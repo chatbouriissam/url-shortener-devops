@@ -68,8 +68,8 @@ ISSUES = [
 
 def gh(*args, stdin=None):
     """Run a gh command; stop with a readable message if it fails."""
-    res = subprocess.run(["gh", *args], input=stdin, text=True, encoding="utf-8",
-                         capture_output=True)
+    res = subprocess.run(["gh", *args], check=False, input=stdin, text=True, encoding="utf-8",
+                        capture_output=True)
     if res.returncode != 0:
         sys.exit(f"\nERROR running: gh {' '.join(args[:4])} ...\n{res.stderr.strip()}")
     return res.stdout.strip()
