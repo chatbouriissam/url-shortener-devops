@@ -1,0 +1,3803 @@
+url-shortener-devops
+│   .git
+│   ├── hooks
+│   │   ├── applypatch-msg.sample
+│   │   ├── commit-msg.sample
+│   │   ├── fsmonitor-watchman.sample
+│   │   ├── post-update.sample
+│   │   ├── pre-applypatch.sample
+│   │   ├── pre-commit.sample
+│   │   ├── pre-merge-commit.sample
+│   │   ├── pre-push.sample
+│   │   ├── pre-rebase.sample
+│   │   ├── pre-receive.sample
+│   │   ├── prepare-commit-msg.sample
+│   │   ├── push-to-checkout.sample
+│   │   ├── sendemail-validate.sample
+│   │   └── update.sample
+│   ├── info
+│   │   └── exclude
+│   ├── logs
+│   │   ├── refs
+│   │   │   ├── heads
+│   │   │   │   ├── chore
+│   │   │   │   │   └── repo-setup
+│   │   │   │   ├── feature
+│   │   │   │   │   ├── backend-api
+│   │   │   │   │   ├── ci
+│   │   │   │   │   ├── compose
+│   │   │   │   │   ├── dockerfile
+│   │   │   │   │   └── metrics
+│   │   │   │   └── main
+│   │   │   └── remotes
+│   │   │       └── origin
+│   │   │           ├── chore
+│   │   │           │   └── repo-setup
+│   │   │           ├── feature
+│   │   │           │   ├── backend-api
+│   │   │           │   ├── ci
+│   │   │           │   ├── compose
+│   │   │           │   └── dockerfile
+│   │   │           ├── HEAD
+│   │   │           └── main
+│   │   └── HEAD
+│   ├── objects
+│   │   ├── 05
+│   │   │   └── 71ed8f6e0d10dad01f3e51c28f5dcbde1149fe
+│   │   ├── 0c
+│   │   │   └── 0b55c761f50d01e87a61de84add1daea7fcbd9
+│   │   ├── 1b
+│   │   │   └── b495247ffe5402717d78a25429143beff72e8e
+│   │   ├── 28
+│   │   │   └── a1db2547d2b89e144b4af9cf565ecf44598cd6
+│   │   ├── 2b
+│   │   │   └── 1af2944366fcd99ea481fd44350d135139bd59
+│   │   ├── 2c
+│   │   │   └── 2604409ad975dcc86a56505efdc8df7b7a4fdd
+│   │   ├── 3d
+│   │   │   └── 3a73fc98d559400cba0b33d5e41078c87236bd
+│   │   ├── 3e
+│   │   │   └── 39af61d0487c8eceb83d14131c9fdd84021c74
+│   │   ├── 47
+│   │   │   └── 87ffdbf250547a5c6e33db76079c14fb065914
+│   │   ├── 4a
+│   │   │   └── 7764fffb835ffb8ccc59223d458374b6334c92
+│   │   ├── 52
+│   │   │   └── d8e32dbce0cf8cb99cc090a2a53838cd953d10
+│   │   ├── 56
+│   │   │   └── d4459ff216f0961491f322536b5fc2c86996c8
+│   │   ├── 68
+│   │   │   └── 751ea7baefdcc38bf79e9054e4a2a5df0b89bd
+│   │   ├── 6e
+│   │   │   └── 03279f996e196c8dee6ee2c319af52ab23c5ad
+│   │   ├── 6f
+│   │   │   └── d6f643f95c3d428af107b064a457a00e48a1c5
+│   │   ├── 71
+│   │   │   └── e314c420e79eabce8240b9520f02ce96d24902
+│   │   ├── 72
+│   │   │   └── 32f41daee88607bdc666e9ba194fedefe7d706
+│   │   ├── 75
+│   │   │   └── 83cbcf79c30c3de83e6fd2f7b35255c3e76bdd
+│   │   ├── 76
+│   │   │   └── 414fc2a3125417fb44fe7c8cce2ce454dbe31f
+│   │   ├── 77
+│   │   │   └── 229b93d36942179bd43f65fcd32be245320c1a
+│   │   ├── 7d
+│   │   │   └── f8cc19d539a743811db0ca25f2927ab372fe8a
+│   │   ├── 85
+│   │   │   └── 78b51dd299a760542b847b14d616b84d894f72
+│   │   ├── 89
+│   │   │   └── 5b6941b971b1972fe3ec766c5cfb586eac4946
+│   │   ├── 8e
+│   │   │   └── 0578a0c2cb636e21d871d5ae4fdbb81887bee2
+│   │   ├── 8f
+│   │   │   └── 550e790e636372e4aa96b3acf0c0e83e2a7d6e
+│   │   ├── 9b
+│   │   │   └── 30b0c31edc1c0567bf5d7bec49466b7c265045
+│   │   ├── 9d
+│   │   │   └── 31a7a44d0c29681721bfaea6b023f626f3fb15
+│   │   ├── 9f
+│   │   │   └── 3fea30cf8a15af12e1477d51b79b016b7c81d3
+│   │   ├── a2
+│   │   │   └── 797aab075ee055808ba62f651c12e9db38166e
+│   │   ├── a4
+│   │   │   └── 4932510b3623efbf8dc19057661c2d2316a653
+│   │   ├── b6
+│   │   │   └── 5b83cba74ae24cfd413e342536271ada92d21d
+│   │   ├── b8
+│   │   │   └── 8ea28bc1810f68b9a98f3ae60851ef54fb8e72
+│   │   ├── ba
+│   │   │   └── 8fd4b43705de432f30a857b21878a6dd43c18f
+│   │   ├── c0
+│   │   │   └── e35438dfee7e5837d007e092188e2b74357f02
+│   │   ├── c4
+│   │   │   └── 1dbee934479b52059493d23aba569538054601
+│   │   ├── ca
+│   │   │   └── db26ad29a89d8fd82860242c2edffa4b60ad12
+│   │   ├── d1
+│   │   │   └── 002fe148b601c4f24e813e347b1ebb376d918c
+│   │   ├── da
+│   │   │   ├── ae48da1d9f407091e3eef327fd8aa1b8327308
+│   │   │   └── b11a9a099b5e146f8966febf16131f68e6cd18
+│   │   ├── db
+│   │   │   └── dc1cc025b433e92ac3094e1bf507640bb04e29
+│   │   ├── e6
+│   │   │   └── 9de29bb2d1d6434b8b29ae775ad8c2e48c5391
+│   │   ├── ef
+│   │   │   └── 6cc1f362cbd8e02b887a0a35b901ba454c268e
+│   │   ├── f6
+│   │   │   ├── 1eb9d5097769a3c97e99432ac2299fe45cd5d7
+│   │   │   └── 388f461f0d5633cc8ff926ca26d06faa538435
+│   │   ├── fa
+│   │   │   └── f15b2d2f2d733ebc1b670ee14f15332a7ed2c2
+│   │   ├── info
+│   │   └── pack
+│   │       ├── pack-b93811071c9bf1fe0c13451d5f4a38979433063d.idx
+│   │       ├── pack-b93811071c9bf1fe0c13451d5f4a38979433063d.pack
+│   │       └── pack-b93811071c9bf1fe0c13451d5f4a38979433063d.rev
+│   ├── refs
+│   │   ├── heads
+│   │   │   ├── chore
+│   │   │   │   └── repo-setup
+│   │   │   ├── feature
+│   │   │   │   ├── backend-api
+│   │   │   │   ├── ci
+│   │   │   │   ├── compose
+│   │   │   │   ├── dockerfile
+│   │   │   │   └── metrics
+│   │   │   └── main
+│   │   ├── remotes
+│   │   │   └── origin
+│   │   │       ├── chore
+│   │   │       │   └── repo-setup
+│   │   │       ├── feature
+│   │   │       │   ├── backend-api
+│   │   │       │   ├── ci
+│   │   │       │   ├── compose
+│   │   │       │   └── dockerfile
+│   │   │       ├── HEAD
+│   │   │       └── main
+│   │   └── tags
+│   ├── COMMIT_EDITMSG
+│   ├── config
+│   ├── description
+│   ├── FETCH_HEAD
+│   ├── HEAD
+│   ├── index
+│   ├── ORIG_HEAD
+│   └── packed-refs
+│   .github
+│   └── workflows
+│       └── ci.yml
+│   .pytest_cache
+│   ├── v
+│   │   └── cache
+│   │       ├── lastfailed
+│   │       ├── nodeids
+│   │       └── stepwise
+│   ├── .gitignore
+│   ├── CACHEDIR.TAG
+│   └── README.md
+│   .ruff_cache
+│   ├── 0.17.6
+│   │   ├── 11041431548810852833
+│   │   ├── 13398787232537164516
+│   │   └── 2863541185283416964
+│   ├── .gitignore
+│   └── CACHEDIR.TAG
+│   .venv
+│   ├── Include
+│   ├── Lib
+│   │   └── site-packages
+│   │       ├── __pycache__
+│   │       │   ├── py.cpython-313.pyc
+│   │       │   └── typing_extensions.cpython-313.pyc
+│   │       ├── _pytest
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── _argcomplete.cpython-313.pyc
+│   │       │   │   ├── _version.cpython-313.pyc
+│   │       │   │   ├── approx.cpython-313.pyc
+│   │       │   │   ├── cacheprovider.cpython-313.pyc
+│   │       │   │   ├── capture.cpython-313.pyc
+│   │       │   │   ├── compat.cpython-313.pyc
+│   │       │   │   ├── debugging.cpython-313.pyc
+│   │       │   │   ├── deprecated.cpython-313.pyc
+│   │       │   │   ├── doctest.cpython-313.pyc
+│   │       │   │   ├── faulthandler.cpython-313.pyc
+│   │       │   │   ├── fixtures.cpython-313.pyc
+│   │       │   │   ├── freeze_support.cpython-313.pyc
+│   │       │   │   ├── helpconfig.cpython-313.pyc
+│   │       │   │   ├── hookspec.cpython-313.pyc
+│   │       │   │   ├── junitxml.cpython-313.pyc
+│   │       │   │   ├── legacypath.cpython-313.pyc
+│   │       │   │   ├── logging.cpython-313.pyc
+│   │       │   │   ├── main.cpython-313.pyc
+│   │       │   │   ├── monkeypatch.cpython-313.pyc
+│   │       │   │   ├── nodeid.cpython-313.pyc
+│   │       │   │   ├── nodes.cpython-313.pyc
+│   │       │   │   ├── outcomes.cpython-313.pyc
+│   │       │   │   ├── pastebin.cpython-313.pyc
+│   │       │   │   ├── pathlib.cpython-313.pyc
+│   │       │   │   ├── pytester_assertions.cpython-313.pyc
+│   │       │   │   ├── pytester.cpython-313.pyc
+│   │       │   │   ├── python.cpython-313.pyc
+│   │       │   │   ├── raises.cpython-313.pyc
+│   │       │   │   ├── recwarn.cpython-313.pyc
+│   │       │   │   ├── reports.cpython-313.pyc
+│   │       │   │   ├── runner.cpython-313.pyc
+│   │       │   │   ├── scope.cpython-313.pyc
+│   │       │   │   ├── setuponly.cpython-313.pyc
+│   │       │   │   ├── setupplan.cpython-313.pyc
+│   │       │   │   ├── skipping.cpython-313.pyc
+│   │       │   │   ├── stash.cpython-313.pyc
+│   │       │   │   ├── stepwise.cpython-313.pyc
+│   │       │   │   ├── subtests.cpython-313.pyc
+│   │       │   │   ├── terminal.cpython-313.pyc
+│   │       │   │   ├── terminalprogress.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   ├── terminalprogress.cpython-313.pyc
+│   │       │   │   ├── threadexception.cpython-313.pyc
+│   │       │   │   ├── timing.cpython-313.pyc
+│   │       │   │   ├── tmpdir.cpython-313.pyc
+│   │       │   │   ├── tracemalloc.cpython-313.pyc
+│   │       │   │   ├── unittest.cpython-313.pyc
+│   │       │   │   ├── unraisableexception.cpython-313.pyc
+│   │       │   │   ├── warning_types.cpython-313.pyc
+│   │       │   │   └── warnings.cpython-313.pyc
+│   │       │   ├── _code
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── code.cpython-313.pyc
+│   │       │   │   │   └── source.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── code.py
+│   │       │   │   └── source.py
+│   │       │   ├── _io
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── pprint.cpython-313.pyc
+│   │       │   │   │   ├── saferepr.cpython-313.pyc
+│   │       │   │   │   ├── terminalwriter.cpython-313.pyc
+│   │       │   │   │   └── wcwidth.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── pprint.py
+│   │       │   │   ├── saferepr.py
+│   │       │   │   ├── terminalwriter.py
+│   │       │   │   └── wcwidth.py
+│   │       │   ├── _py
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── error.cpython-313.pyc
+│   │       │   │   │   └── path.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── error.py
+│   │       │   │   └── path.py
+│   │       │   ├── assertion
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── _compare_any.cpython-313.pyc
+│   │       │   │   │   ├── _compare_mapping.cpython-313.pyc
+│   │       │   │   │   ├── _compare_sequence.cpython-313.pyc
+│   │       │   │   │   ├── _compare_set.cpython-313.pyc
+│   │       │   │   │   ├── _guards.cpython-313.pyc
+│   │       │   │   │   ├── _typing.cpython-313.pyc
+│   │       │   │   │   ├── compare_text.cpython-313.pyc
+│   │       │   │   │   ├── highlight.cpython-313.pyc
+│   │       │   │   │   ├── rewrite.cpython-313.pyc
+│   │       │   │   │   ├── truncate.cpython-313.pyc
+│   │       │   │   │   └── util.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── _compare_any.py
+│   │       │   │   ├── _compare_mapping.py
+│   │       │   │   ├── _compare_sequence.py
+│   │       │   │   ├── _compare_set.py
+│   │       │   │   ├── _guards.py
+│   │       │   │   ├── _typing.py
+│   │       │   │   ├── compare_text.py
+│   │       │   │   ├── highlight.py
+│   │       │   │   ├── rewrite.py
+│   │       │   │   ├── truncate.py
+│   │       │   │   └── util.py
+│   │       │   ├── config
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── argparsing.cpython-313.pyc
+│   │       │   │   │   ├── exceptions.cpython-313.pyc
+│   │       │   │   │   └── findpaths.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── argparsing.py
+│   │       │   │   ├── exceptions.py
+│   │       │   │   └── findpaths.py
+│   │       │   ├── mark
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── expression.cpython-313.pyc
+│   │       │   │   │   └── structures.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── expression.py
+│   │       │   │   └── structures.py
+│   │       │   ├── __init__.py
+│   │       │   ├── _argcomplete.py
+│   │       │   ├── _version.py
+│   │       │   ├── approx.py
+│   │       │   ├── cacheprovider.py
+│   │       │   ├── capture.py
+│   │       │   ├── compat.py
+│   │       │   ├── debugging.py
+│   │       │   ├── deprecated.py
+│   │       │   ├── doctest.py
+│   │       │   ├── faulthandler.py
+│   │       │   ├── fixtures.py
+│   │       │   ├── freeze_support.py
+│   │       │   ├── helpconfig.py
+│   │       │   ├── hookspec.py
+│   │       │   ├── junitxml.py
+│   │       │   ├── legacypath.py
+│   │       │   ├── logging.py
+│   │       │   ├── main.py
+│   │       │   ├── monkeypatch.py
+│   │       │   ├── nodeid.py
+│   │       │   ├── nodes.py
+│   │       │   ├── outcomes.py
+│   │       │   ├── pastebin.py
+│   │       │   ├── pathlib.py
+│   │       │   ├── py.typed
+│   │       │   ├── pytester_assertions.py
+│   │       │   ├── pytester.py
+│   │       │   ├── python.py
+│   │       │   ├── raises.py
+│   │       │   ├── recwarn.py
+│   │       │   ├── reports.py
+│   │       │   ├── runner.py
+│   │       │   ├── scope.py
+│   │       │   ├── setuponly.py
+│   │       │   ├── setupplan.py
+│   │       │   ├── skipping.py
+│   │       │   ├── stash.py
+│   │       │   ├── stepwise.py
+│   │       │   ├── subtests.py
+│   │       │   ├── terminal.py
+│   │       │   ├── terminalprogress.py
+│   │       │   ├── threadexception.py
+│   │       │   ├── timing.py
+│   │       │   ├── tmpdir.py
+│   │       │   ├── tracemalloc.py
+│   │       │   ├── unittest.py
+│   │       │   ├── unraisableexception.py
+│   │       │   ├── warning_types.py
+│   │       │   └── warnings.py
+│   │       ├── _yaml
+│   │       │   ├── __pycache__
+│   │       │   │   └── __init__.cpython-313.pyc
+│   │       │   └── __init__.py
+│   │       ├── annotated_doc
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   └── main.cpython-313.pyc
+│   │       │   ├── __init__.py
+│   │       │   ├── main.py
+│   │       │   └── py.typed
+│   │       ├── annotated_doc-0.0.7.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE
+│   │       │   ├── entry_points.txt
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   └── WHEEL
+│   │       ├── annotated_types
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   └── test_cases.cpython-313.pyc
+│   │       │   ├── __init__.py
+│   │       │   ├── py.typed
+│   │       │   └── test_cases.py
+│   │       ├── annotated_types-0.8.0.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   └── WHEEL
+│   │       ├── anyio
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── _lazyimport.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   ├── _lazyimport.cpython-313.pyc
+│   │       │   │   ├── from_thread.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   ├── from_thread.cpython-313.pyc
+│   │       │   │   ├── functools.cpython-313.pyc
+│   │       │   │   ├── itertools.cpython-313.pyc
+│   │       │   │   ├── lowlevel.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   ├── lowlevel.cpython-313.pyc
+│   │       │   │   ├── pytest_plugin.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   ├── pytest_plugin.cpython-313.pyc
+│   │       │   │   ├── to_interpreter.cpython-313.pyc
+│   │       │   │   ├── to_process.cpython-313.pyc
+│   │       │   │   ├── to_thread.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   └── to_thread.cpython-313.pyc
+│   │       │   ├── _backends
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── _asyncio.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── _asyncio.cpython-313.pyc
+│   │       │   │   │   ├── _trio.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   └── _trio.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── _asyncio.py
+│   │       │   │   └── _trio.py
+│   │       │   ├── _core
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── _asyncio_selector_thread.cpython-313.pyc
+│   │       │   │   │   ├── _concurrency_utils.cpython-313.pyc
+│   │       │   │   │   ├── _contextmanagers.cpython-313.pyc
+│   │       │   │   │   ├── _eventloop.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── _eventloop.cpython-313.pyc
+│   │       │   │   │   ├── _exceptions.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── _exceptions.cpython-313.pyc
+│   │       │   │   │   ├── _fileio.cpython-313.pyc
+│   │       │   │   │   ├── _futures.cpython-313.pyc
+│   │       │   │   │   ├── _resources.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── _resources.cpython-313.pyc
+│   │       │   │   │   ├── _signals.cpython-313.pyc
+│   │       │   │   │   ├── _sockets.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── _sockets.cpython-313.pyc
+│   │       │   │   │   ├── _streams.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── _streams.cpython-313.pyc
+│   │       │   │   │   ├── _subprocesses.cpython-313.pyc
+│   │       │   │   │   ├── _synchronization.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── _synchronization.cpython-313.pyc
+│   │       │   │   │   ├── _tasks.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── _tasks.cpython-313.pyc
+│   │       │   │   │   ├── _tempfile.cpython-313.pyc
+│   │       │   │   │   ├── _testing.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── _testing.cpython-313.pyc
+│   │       │   │   │   ├── _typedattr.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   └── _typedattr.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── _asyncio_selector_thread.py
+│   │       │   │   ├── _concurrency_utils.py
+│   │       │   │   ├── _contextmanagers.py
+│   │       │   │   ├── _eventloop.py
+│   │       │   │   ├── _exceptions.py
+│   │       │   │   ├── _fileio.py
+│   │       │   │   ├── _futures.py
+│   │       │   │   ├── _resources.py
+│   │       │   │   ├── _signals.py
+│   │       │   │   ├── _sockets.py
+│   │       │   │   ├── _streams.py
+│   │       │   │   ├── _subprocesses.py
+│   │       │   │   ├── _synchronization.py
+│   │       │   │   ├── _tasks.py
+│   │       │   │   ├── _tempfile.py
+│   │       │   │   ├── _testing.py
+│   │       │   │   └── _typedattr.py
+│   │       │   ├── abc
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── _eventloop.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── _eventloop.cpython-313.pyc
+│   │       │   │   │   ├── _resources.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── _resources.cpython-313.pyc
+│   │       │   │   │   ├── _sockets.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── _sockets.cpython-313.pyc
+│   │       │   │   │   ├── _streams.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── _streams.cpython-313.pyc
+│   │       │   │   │   ├── _subprocesses.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── _subprocesses.cpython-313.pyc
+│   │       │   │   │   ├── _tasks.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── _tasks.cpython-313.pyc
+│   │       │   │   │   ├── _testing.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   └── _testing.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── _eventloop.py
+│   │       │   │   ├── _resources.py
+│   │       │   │   ├── _sockets.py
+│   │       │   │   ├── _streams.py
+│   │       │   │   ├── _subprocesses.py
+│   │       │   │   ├── _tasks.py
+│   │       │   │   └── _testing.py
+│   │       │   ├── streams
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── buffered.cpython-313.pyc
+│   │       │   │   │   ├── file.cpython-313.pyc
+│   │       │   │   │   ├── memory.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── memory.cpython-313.pyc
+│   │       │   │   │   ├── stapled.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   ├── stapled.cpython-313.pyc
+│   │       │   │   │   ├── text.cpython-313.pyc
+│   │       │   │   │   ├── tls.cpython-313-pytest-9.2.0.pyc
+│   │       │   │   │   └── tls.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── buffered.py
+│   │       │   │   ├── file.py
+│   │       │   │   ├── memory.py
+│   │       │   │   ├── stapled.py
+│   │       │   │   ├── text.py
+│   │       │   │   └── tls.py
+│   │       │   ├── __init__.py
+│   │       │   ├── _lazyimport.py
+│   │       │   ├── from_thread.py
+│   │       │   ├── functools.py
+│   │       │   ├── itertools.py
+│   │       │   ├── lowlevel.py
+│   │       │   ├── py.typed
+│   │       │   ├── pytest_plugin.py
+│   │       │   ├── to_interpreter.py
+│   │       │   ├── to_process.py
+│   │       │   └── to_thread.py
+│   │       ├── anyio-4.16.0.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE
+│   │       │   ├── entry_points.txt
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   ├── top_level.txt
+│   │       │   └── WHEEL
+│   │       ├── certifi
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── __main__.cpython-313.pyc
+│   │       │   │   └── core.cpython-313.pyc
+│   │       │   ├── tests
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   └── test_certify.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   └── test_certify.py
+│   │       │   ├── __init__.py
+│   │       │   ├── __main__.py
+│   │       │   ├── cacert.pem
+│   │       │   ├── core.py
+│   │       │   └── py.typed
+│   │       ├── certifi-2026.11.20.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   ├── top_level.txt
+│   │       │   └── WHEEL
+│   │       ├── click
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── _compat.cpython-313.pyc
+│   │       │   │   ├── _termui_impl.cpython-313.pyc
+│   │       │   │   ├── _textwrap.cpython-313.pyc
+│   │       │   │   ├── _utils.cpython-313.pyc
+│   │       │   │   ├── _winconsole.cpython-313.pyc
+│   │       │   │   ├── core.cpython-313.pyc
+│   │       │   │   ├── decorators.cpython-313.pyc
+│   │       │   │   ├── exceptions.cpython-313.pyc
+│   │       │   │   ├── formatting.cpython-313.pyc
+│   │       │   │   ├── globals.cpython-313.pyc
+│   │       │   │   ├── parser.cpython-313.pyc
+│   │       │   │   ├── shell_completion.cpython-313.pyc
+│   │       │   │   ├── termui.cpython-313.pyc
+│   │       │   │   ├── testing.cpython-313.pyc
+│   │       │   │   ├── types.cpython-313.pyc
+│   │       │   │   └── utils.cpython-313.pyc
+│   │       │   ├── __init__.py
+│   │       │   ├── _compat.py
+│   │       │   ├── _termui_impl.py
+│   │       │   ├── _textwrap.py
+│   │       │   ├── _utils.py
+│   │       │   ├── _winconsole.py
+│   │       │   ├── core.py
+│   │       │   ├── decorators.py
+│   │       │   ├── exceptions.py
+│   │       │   ├── formatting.py
+│   │       │   ├── globals.py
+│   │       │   ├── parser.py
+│   │       │   ├── py.typed
+│   │       │   ├── shell_completion.py
+│   │       │   ├── termui.py
+│   │       │   ├── testing.py
+│   │       │   ├── types.py
+│   │       │   └── utils.py
+│   │       ├── click-8.5.1.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE.txt
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   └── WHEEL
+│   │       ├── colorama
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── ansi.cpython-313.pyc
+│   │       │   │   ├── ansitowin32.cpython-313.pyc
+│   │       │   │   ├── initialise.cpython-313.pyc
+│   │       │   │   ├── win32.cpython-313.pyc
+│   │       │   │   └── winterm.cpython-313.pyc
+│   │       │   ├── tests
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── ansi_test.cpython-313.pyc
+│   │       │   │   │   ├── ansitowin32_test.cpython-313.pyc
+│   │       │   │   │   ├── initialise_test.cpython-313.pyc
+│   │       │   │   │   ├── isatty_test.cpython-313.pyc
+│   │       │   │   │   ├── utils.cpython-313.pyc
+│   │       │   │   │   └── winterm_test.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── ansi_test.py
+│   │       │   │   ├── ansitowin32_test.py
+│   │       │   │   ├── initialise_test.py
+│   │       │   │   ├── isatty_test.py
+│   │       │   │   ├── utils.py
+│   │       │   │   └── winterm_test.py
+│   │       │   ├── __init__.py
+│   │       │   ├── ansi.py
+│   │       │   ├── ansitowin32.py
+│   │       │   ├── initialise.py
+│   │       │   ├── win32.py
+│   │       │   └── winterm.py
+│   │       ├── colorama-0.4.6.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE.txt
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   └── WHEEL
+│   │       ├── dotenv
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── __main__.cpython-313.pyc
+│   │       │   │   ├── cli.cpython-313.pyc
+│   │       │   │   ├── ipython.cpython-313.pyc
+│   │       │   │   ├── main.cpython-313.pyc
+│   │       │   │   ├── parser.cpython-313.pyc
+│   │       │   │   ├── variables.cpython-313.pyc
+│   │       │   │   └── version.cpython-313.pyc
+│   │       │   ├── __init__.py
+│   │       │   ├── __main__.py
+│   │       │   ├── cli.py
+│   │       │   ├── ipython.py
+│   │       │   ├── main.py
+│   │       │   ├── parser.py
+│   │       │   ├── py.typed
+│   │       │   ├── variables.py
+│   │       │   └── version.py
+│   │       ├── fastapi
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── __main__.cpython-313.pyc
+│   │       │   │   ├── _body_limit.cpython-313.pyc
+│   │       │   │   ├── _form_limits.cpython-313.pyc
+│   │       │   │   ├── applications.cpython-313.pyc
+│   │       │   │   ├── background.cpython-313.pyc
+│   │       │   │   ├── cli.cpython-313.pyc
+│   │       │   │   ├── concurrency.cpython-313.pyc
+│   │       │   │   ├── datastructures.cpython-313.pyc
+│   │       │   │   ├── encoders.cpython-313.pyc
+│   │       │   │   ├── exception_handlers.cpython-313.pyc
+│   │       │   │   ├── exceptions.cpython-313.pyc
+│   │       │   │   ├── logger.cpython-313.pyc
+│   │       │   │   ├── param_functions.cpython-313.pyc
+│   │       │   │   ├── params.cpython-313.pyc
+│   │       │   │   ├── requests.cpython-313.pyc
+│   │       │   │   ├── responses.cpython-313.pyc
+│   │       │   │   ├── routing.cpython-313.pyc
+│   │       │   │   ├── sse.cpython-313.pyc
+│   │       │   │   ├── staticfiles.cpython-313.pyc
+│   │       │   │   ├── templating.cpython-313.pyc
+│   │       │   │   ├── testclient.cpython-313.pyc
+│   │       │   │   ├── types.cpython-313.pyc
+│   │       │   │   ├── utils.cpython-313.pyc
+│   │       │   │   └── websockets.cpython-313.pyc
+│   │       │   ├── _compat
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── shared.cpython-313.pyc
+│   │       │   │   │   └── v2.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── shared.py
+│   │       │   │   └── v2.py
+│   │       │   ├── .agents
+│   │       │   │   └── skills
+│   │       │   │       └── fastapi
+│   │       │   │           ├── references
+│   │       │   │           │   ├── dependencies.md
+│   │       │   │           │   ├── fastapi-cloud.md
+│   │       │   │           │   ├── other-tools.md
+│   │       │   │           │   ├── parameter-models.md
+│   │       │   │           │   ├── path-operations.md
+│   │       │   │           │   ├── pydantic.md
+│   │       │   │           │   ├── responses.md
+│   │       │   │           │   └── streaming.md
+│   │       │   │           └── SKILL.md
+│   │       │   ├── dependencies
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── models.cpython-313.pyc
+│   │       │   │   │   └── utils.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── models.py
+│   │       │   │   └── utils.py
+│   │       │   ├── middleware
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── asyncexitstack.cpython-313.pyc
+│   │       │   │   │   ├── cors.cpython-313.pyc
+│   │       │   │   │   ├── gzip.cpython-313.pyc
+│   │       │   │   │   ├── httpsredirect.cpython-313.pyc
+│   │       │   │   │   ├── trustedhost.cpython-313.pyc
+│   │       │   │   │   └── wsgi.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── asyncexitstack.py
+│   │       │   │   ├── cors.py
+│   │       │   │   ├── gzip.py
+│   │       │   │   ├── httpsredirect.py
+│   │       │   │   ├── trustedhost.py
+│   │       │   │   └── wsgi.py
+│   │       │   ├── openapi
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── constants.cpython-313.pyc
+│   │       │   │   │   ├── docs.cpython-313.pyc
+│   │       │   │   │   ├── models.cpython-313.pyc
+│   │       │   │   │   └── utils.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── constants.py
+│   │       │   │   ├── docs.py
+│   │       │   │   ├── models.py
+│   │       │   │   └── utils.py
+│   │       │   ├── security
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── api_key.cpython-313.pyc
+│   │       │   │   │   ├── base.cpython-313.pyc
+│   │       │   │   │   ├── http.cpython-313.pyc
+│   │       │   │   │   ├── oauth2.cpython-313.pyc
+│   │       │   │   │   ├── open_id_connect_url.cpython-313.pyc
+│   │       │   │   │   └── utils.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── api_key.py
+│   │       │   │   ├── base.py
+│   │       │   │   ├── http.py
+│   │       │   │   ├── oauth2.py
+│   │       │   │   ├── open_id_connect_url.py
+│   │       │   │   └── utils.py
+│   │       │   ├── telemetry
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── _api.cpython-313.pyc
+│   │       │   │   │   ├── _asgi.cpython-313.pyc
+│   │       │   │   │   └── _runtime.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── _api.py
+│   │       │   │   ├── _asgi.py
+│   │       │   │   └── _runtime.py
+│   │       │   ├── __init__.py
+│   │       │   ├── __main__.py
+│   │       │   ├── _body_limit.py
+│   │       │   ├── _form_limits.py
+│   │       │   ├── applications.py
+│   │       │   ├── background.py
+│   │       │   ├── cli.py
+│   │       │   ├── concurrency.py
+│   │       │   ├── datastructures.py
+│   │       │   ├── encoders.py
+│   │       │   ├── exception_handlers.py
+│   │       │   ├── exceptions.py
+│   │       │   ├── logger.py
+│   │       │   ├── param_functions.py
+│   │       │   ├── params.py
+│   │       │   ├── py.typed
+│   │       │   ├── requests.py
+│   │       │   ├── responses.py
+│   │       │   ├── routing.py
+│   │       │   ├── sse.py
+│   │       │   ├── staticfiles.py
+│   │       │   ├── templating.py
+│   │       │   ├── testclient.py
+│   │       │   ├── types.py
+│   │       │   ├── utils.py
+│   │       │   └── websockets.py
+│   │       ├── fastapi-0.165.0.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE
+│   │       │   ├── entry_points.txt
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   ├── REQUESTED
+│   │       │   └── WHEEL
+│   │       ├── h11
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── _abnf.cpython-313.pyc
+│   │       │   │   ├── _connection.cpython-313.pyc
+│   │       │   │   ├── _events.cpython-313.pyc
+│   │       │   │   ├── _headers.cpython-313.pyc
+│   │       │   │   ├── _readers.cpython-313.pyc
+│   │       │   │   ├── _receivebuffer.cpython-313.pyc
+│   │       │   │   ├── _state.cpython-313.pyc
+│   │       │   │   ├── _util.cpython-313.pyc
+│   │       │   │   ├── _version.cpython-313.pyc
+│   │       │   │   └── _writers.cpython-313.pyc
+│   │       │   ├── __init__.py
+│   │       │   ├── _abnf.py
+│   │       │   ├── _connection.py
+│   │       │   ├── _events.py
+│   │       │   ├── _headers.py
+│   │       │   ├── _readers.py
+│   │       │   ├── _receivebuffer.py
+│   │       │   ├── _state.py
+│   │       │   ├── _util.py
+│   │       │   ├── _version.py
+│   │       │   ├── _writers.py
+│   │       │   └── py.typed
+│   │       ├── h11-0.16.0.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE.txt
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   ├── top_level.txt
+│   │       │   └── WHEEL
+│   │       ├── httpcore
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── _api.cpython-313.pyc
+│   │       │   │   ├── _exceptions.cpython-313.pyc
+│   │       │   │   ├── _models.cpython-313.pyc
+│   │       │   │   ├── _ssl.cpython-313.pyc
+│   │       │   │   ├── _synchronization.cpython-313.pyc
+│   │       │   │   ├── _trace.cpython-313.pyc
+│   │       │   │   └── _utils.cpython-313.pyc
+│   │       │   ├── _async
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── connection_pool.cpython-313.pyc
+│   │       │   │   │   ├── connection.cpython-313.pyc
+│   │       │   │   │   ├── http_proxy.cpython-313.pyc
+│   │       │   │   │   ├── http11.cpython-313.pyc
+│   │       │   │   │   ├── http2.cpython-313.pyc
+│   │       │   │   │   ├── interfaces.cpython-313.pyc
+│   │       │   │   │   └── socks_proxy.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── connection_pool.py
+│   │       │   │   ├── connection.py
+│   │       │   │   ├── http_proxy.py
+│   │       │   │   ├── http11.py
+│   │       │   │   ├── http2.py
+│   │       │   │   ├── interfaces.py
+│   │       │   │   └── socks_proxy.py
+│   │       │   ├── _backends
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── anyio.cpython-313.pyc
+│   │       │   │   │   ├── auto.cpython-313.pyc
+│   │       │   │   │   ├── base.cpython-313.pyc
+│   │       │   │   │   ├── mock.cpython-313.pyc
+│   │       │   │   │   ├── sync.cpython-313.pyc
+│   │       │   │   │   └── trio.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── anyio.py
+│   │       │   │   ├── auto.py
+│   │       │   │   ├── base.py
+│   │       │   │   ├── mock.py
+│   │       │   │   ├── sync.py
+│   │       │   │   └── trio.py
+│   │       │   ├── _sync
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── connection_pool.cpython-313.pyc
+│   │       │   │   │   ├── connection.cpython-313.pyc
+│   │       │   │   │   ├── http_proxy.cpython-313.pyc
+│   │       │   │   │   ├── http11.cpython-313.pyc
+│   │       │   │   │   ├── http2.cpython-313.pyc
+│   │       │   │   │   ├── interfaces.cpython-313.pyc
+│   │       │   │   │   └── socks_proxy.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── connection_pool.py
+│   │       │   │   ├── connection.py
+│   │       │   │   ├── http_proxy.py
+│   │       │   │   ├── http11.py
+│   │       │   │   ├── http2.py
+│   │       │   │   ├── interfaces.py
+│   │       │   │   └── socks_proxy.py
+│   │       │   ├── __init__.py
+│   │       │   ├── _api.py
+│   │       │   ├── _exceptions.py
+│   │       │   ├── _models.py
+│   │       │   ├── _ssl.py
+│   │       │   ├── _synchronization.py
+│   │       │   ├── _trace.py
+│   │       │   ├── _utils.py
+│   │       │   └── py.typed
+│   │       ├── httpcore-1.0.9.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE.md
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   └── WHEEL
+│   │       ├── httptools
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   └── _version.cpython-313.pyc
+│   │       │   ├── parser
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── errors.cpython-313.pyc
+│   │       │   │   │   └── protocol.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── cparser.pxd
+│   │       │   │   ├── errors.py
+│   │       │   │   ├── parser.cp313-win_amd64.pyd
+│   │       │   │   ├── parser.pyi
+│   │       │   │   ├── parser.pyx
+│   │       │   │   ├── protocol.py
+│   │       │   │   ├── python.pxd
+│   │       │   │   ├── url_cparser.pxd
+│   │       │   │   ├── url_parser.cp313-win_amd64.pyd
+│   │       │   │   ├── url_parser.pyi
+│   │       │   │   └── url_parser.pyx
+│   │       │   ├── __init__.py
+│   │       │   ├── _version.py
+│   │       │   └── py.typed
+│   │       ├── httptools-0.9.0.dist-info
+│   │       │   ├── licenses
+│   │       │   │   ├── vendor
+│   │       │   │   │   ├── http-parser
+│   │       │   │   │   │   └── LICENSE-MIT
+│   │       │   │   │   └── llhttp
+│   │       │   │   │       └── LICENSE
+│   │       │   │   └── LICENSE
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   ├── top_level.txt
+│   │       │   └── WHEEL
+│   │       ├── httpx
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── __version__.cpython-313.pyc
+│   │       │   │   ├── _api.cpython-313.pyc
+│   │       │   │   ├── _auth.cpython-313.pyc
+│   │       │   │   ├── _client.cpython-313.pyc
+│   │       │   │   ├── _config.cpython-313.pyc
+│   │       │   │   ├── _content.cpython-313.pyc
+│   │       │   │   ├── _decoders.cpython-313.pyc
+│   │       │   │   ├── _exceptions.cpython-313.pyc
+│   │       │   │   ├── _main.cpython-313.pyc
+│   │       │   │   ├── _models.cpython-313.pyc
+│   │       │   │   ├── _multipart.cpython-313.pyc
+│   │       │   │   ├── _status_codes.cpython-313.pyc
+│   │       │   │   ├── _types.cpython-313.pyc
+│   │       │   │   ├── _urlparse.cpython-313.pyc
+│   │       │   │   ├── _urls.cpython-313.pyc
+│   │       │   │   └── _utils.cpython-313.pyc
+│   │       │   ├── _transports
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── asgi.cpython-313.pyc
+│   │       │   │   │   ├── base.cpython-313.pyc
+│   │       │   │   │   ├── default.cpython-313.pyc
+│   │       │   │   │   ├── mock.cpython-313.pyc
+│   │       │   │   │   └── wsgi.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── asgi.py
+│   │       │   │   ├── base.py
+│   │       │   │   ├── default.py
+│   │       │   │   ├── mock.py
+│   │       │   │   └── wsgi.py
+│   │       │   ├── __init__.py
+│   │       │   ├── __version__.py
+│   │       │   ├── _api.py
+│   │       │   ├── _auth.py
+│   │       │   ├── _client.py
+│   │       │   ├── _config.py
+│   │       │   ├── _content.py
+│   │       │   ├── _decoders.py
+│   │       │   ├── _exceptions.py
+│   │       │   ├── _main.py
+│   │       │   ├── _models.py
+│   │       │   ├── _multipart.py
+│   │       │   ├── _status_codes.py
+│   │       │   ├── _types.py
+│   │       │   ├── _urlparse.py
+│   │       │   ├── _urls.py
+│   │       │   ├── _utils.py
+│   │       │   └── py.typed
+│   │       ├── httpx-0.29.0.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE.md
+│   │       │   ├── entry_points.txt
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   ├── REQUESTED
+│   │       │   └── WHEEL
+│   │       ├── idna
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── __main__.cpython-313.pyc
+│   │       │   │   ├── cli.cpython-313.pyc
+│   │       │   │   ├── codec.cpython-313.pyc
+│   │       │   │   ├── compat.cpython-313.pyc
+│   │       │   │   ├── core.cpython-313.pyc
+│   │       │   │   ├── idnadata.cpython-313.pyc
+│   │       │   │   ├── intranges.cpython-313.pyc
+│   │       │   │   ├── package_data.cpython-313.pyc
+│   │       │   │   └── uts46data.cpython-313.pyc
+│   │       │   ├── __init__.py
+│   │       │   ├── __main__.py
+│   │       │   ├── cli.py
+│   │       │   ├── codec.py
+│   │       │   ├── compat.py
+│   │       │   ├── core.py
+│   │       │   ├── idnadata.py
+│   │       │   ├── intranges.py
+│   │       │   ├── package_data.py
+│   │       │   ├── py.typed
+│   │       │   └── uts46data.py
+│   │       ├── idna-3.20.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE.md
+│   │       │   ├── entry_points.txt
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   └── WHEEL
+│   │       ├── iniconfig
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── _parse.cpython-313.pyc
+│   │       │   │   ├── _version.cpython-313.pyc
+│   │       │   │   └── exceptions.cpython-313.pyc
+│   │       │   ├── __init__.py
+│   │       │   ├── _parse.py
+│   │       │   ├── _version.py
+│   │       │   ├── exceptions.py
+│   │       │   └── py.typed
+│   │       ├── iniconfig-2.3.1.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   ├── top_level.txt
+│   │       │   └── WHEEL
+│   │       ├── opentelemetry
+│   │       │   ├── _logs
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   └── __init__.cpython-313.pyc
+│   │       │   │   ├── _internal
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   └── __init__.cpython-313.pyc
+│   │       │   │   │   └── __init__.py
+│   │       │   │   ├── severity
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   └── __init__.cpython-313.pyc
+│   │       │   │   │   └── __init__.py
+│   │       │   │   ├── __init__.py
+│   │       │   │   └── py.typed
+│   │       │   ├── attributes
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   └── __init__.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   └── py.typed
+│   │       │   ├── baggage
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   └── __init__.cpython-313.pyc
+│   │       │   │   ├── propagation
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   └── __init__.cpython-313.pyc
+│   │       │   │   │   └── __init__.py
+│   │       │   │   ├── __init__.py
+│   │       │   │   └── py.typed
+│   │       │   ├── context
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── context.cpython-313.pyc
+│   │       │   │   │   └── contextvars_context.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── context.py
+│   │       │   │   ├── contextvars_context.py
+│   │       │   │   └── py.typed
+│   │       │   ├── environment_variables
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   └── __init__.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   └── py.typed
+│   │       │   ├── metrics
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   └── __init__.cpython-313.pyc
+│   │       │   │   ├── _internal
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── instrument.cpython-313.pyc
+│   │       │   │   │   │   └── observation.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── instrument.py
+│   │       │   │   │   └── observation.py
+│   │       │   │   ├── __init__.py
+│   │       │   │   └── py.typed
+│   │       │   ├── propagate
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   └── __init__.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   └── py.typed
+│   │       │   ├── propagators
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── _envcarrier.cpython-313.pyc
+│   │       │   │   │   ├── composite.cpython-313.pyc
+│   │       │   │   │   └── textmap.cpython-313.pyc
+│   │       │   │   ├── _envcarrier.py
+│   │       │   │   ├── composite.py
+│   │       │   │   ├── py.typed
+│   │       │   │   └── textmap.py
+│   │       │   ├── trace
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── span.cpython-313.pyc
+│   │       │   │   │   └── status.cpython-313.pyc
+│   │       │   │   ├── propagation
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   └── tracecontext.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   └── tracecontext.py
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── py.typed
+│   │       │   │   ├── span.py
+│   │       │   │   └── status.py
+│   │       │   ├── util
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── _decorator.cpython-313.pyc
+│   │       │   │   │   ├── _importlib_metadata.cpython-313.pyc
+│   │       │   │   │   ├── _once.cpython-313.pyc
+│   │       │   │   │   ├── _providers.cpython-313.pyc
+│   │       │   │   │   ├── re.cpython-313.pyc
+│   │       │   │   │   └── types.cpython-313.pyc
+│   │       │   │   ├── _decorator.py
+│   │       │   │   ├── _importlib_metadata.py
+│   │       │   │   ├── _once.py
+│   │       │   │   ├── _providers.py
+│   │       │   │   ├── py.typed
+│   │       │   │   ├── re.py
+│   │       │   │   └── types.py
+│   │       │   ├── version
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   └── __init__.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   └── py.typed
+│   │       │   └── py.typed
+│   │       ├── opentelemetry_api-1.45.2.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE
+│   │       │   ├── entry_points.txt
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   └── WHEEL
+│   │       ├── packaging
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── _elffile.cpython-313.pyc
+│   │       │   │   ├── _manylinux.cpython-313.pyc
+│   │       │   │   ├── _musllinux.cpython-313.pyc
+│   │       │   │   ├── _parser.cpython-313.pyc
+│   │       │   │   ├── _ranges.cpython-313.pyc
+│   │       │   │   ├── _structures.cpython-313.pyc
+│   │       │   │   ├── _tokenizer.cpython-313.pyc
+│   │       │   │   ├── dependency_groups.cpython-313.pyc
+│   │       │   │   ├── direct_url.cpython-313.pyc
+│   │       │   │   ├── errors.cpython-313.pyc
+│   │       │   │   ├── markers.cpython-313.pyc
+│   │       │   │   ├── metadata.cpython-313.pyc
+│   │       │   │   ├── pylock.cpython-313.pyc
+│   │       │   │   ├── ranges.cpython-313.pyc
+│   │       │   │   ├── requirements.cpython-313.pyc
+│   │       │   │   ├── specifiers.cpython-313.pyc
+│   │       │   │   ├── tags.cpython-313.pyc
+│   │       │   │   ├── utils.cpython-313.pyc
+│   │       │   │   └── version.cpython-313.pyc
+│   │       │   ├── licenses
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   └── _spdx.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   └── _spdx.py
+│   │       │   ├── __init__.py
+│   │       │   ├── _elffile.py
+│   │       │   ├── _manylinux.py
+│   │       │   ├── _musllinux.py
+│   │       │   ├── _parser.py
+│   │       │   ├── _ranges.py
+│   │       │   ├── _structures.py
+│   │       │   ├── _tokenizer.py
+│   │       │   ├── dependency_groups.py
+│   │       │   ├── direct_url.py
+│   │       │   ├── errors.py
+│   │       │   ├── markers.py
+│   │       │   ├── metadata.py
+│   │       │   ├── py.typed
+│   │       │   ├── pylock.py
+│   │       │   ├── ranges.py
+│   │       │   ├── requirements.py
+│   │       │   ├── specifiers.py
+│   │       │   ├── tags.py
+│   │       │   ├── utils.py
+│   │       │   └── version.py
+│   │       ├── packaging-26.4.dist-info
+│   │       │   ├── licenses
+│   │       │   │   ├── LICENSE
+│   │       │   │   ├── LICENSE.APACHE
+│   │       │   │   └── LICENSE.BSD
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   └── WHEEL
+│   │       ├── pip
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── __main__.cpython-313.pyc
+│   │       │   │   └── __pip-runner__.cpython-313.pyc
+│   │       │   ├── _internal
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── build_env.cpython-313.pyc
+│   │       │   │   │   ├── cache.cpython-313.pyc
+│   │       │   │   │   ├── configuration.cpython-313.pyc
+│   │       │   │   │   ├── exceptions.cpython-313.pyc
+│   │       │   │   │   ├── main.cpython-313.pyc
+│   │       │   │   │   ├── pyproject.cpython-313.pyc
+│   │       │   │   │   ├── self_outdated_check.cpython-313.pyc
+│   │       │   │   │   └── wheel_builder.cpython-313.pyc
+│   │       │   │   ├── cli
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── autocompletion.cpython-313.pyc
+│   │       │   │   │   │   ├── base_command.cpython-313.pyc
+│   │       │   │   │   │   ├── cmdoptions.cpython-313.pyc
+│   │       │   │   │   │   ├── command_context.cpython-313.pyc
+│   │       │   │   │   │   ├── index_command.cpython-313.pyc
+│   │       │   │   │   │   ├── main_parser.cpython-313.pyc
+│   │       │   │   │   │   ├── main.cpython-313.pyc
+│   │       │   │   │   │   ├── parser.cpython-313.pyc
+│   │       │   │   │   │   ├── progress_bars.cpython-313.pyc
+│   │       │   │   │   │   ├── req_command.cpython-313.pyc
+│   │       │   │   │   │   ├── spinners.cpython-313.pyc
+│   │       │   │   │   │   └── status_codes.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── autocompletion.py
+│   │       │   │   │   ├── base_command.py
+│   │       │   │   │   ├── cmdoptions.py
+│   │       │   │   │   ├── command_context.py
+│   │       │   │   │   ├── index_command.py
+│   │       │   │   │   ├── main_parser.py
+│   │       │   │   │   ├── main.py
+│   │       │   │   │   ├── parser.py
+│   │       │   │   │   ├── progress_bars.py
+│   │       │   │   │   ├── req_command.py
+│   │       │   │   │   ├── spinners.py
+│   │       │   │   │   └── status_codes.py
+│   │       │   │   ├── commands
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── cache.cpython-313.pyc
+│   │       │   │   │   │   ├── check.cpython-313.pyc
+│   │       │   │   │   │   ├── completion.cpython-313.pyc
+│   │       │   │   │   │   ├── configuration.cpython-313.pyc
+│   │       │   │   │   │   ├── debug.cpython-313.pyc
+│   │       │   │   │   │   ├── download.cpython-313.pyc
+│   │       │   │   │   │   ├── freeze.cpython-313.pyc
+│   │       │   │   │   │   ├── hash.cpython-313.pyc
+│   │       │   │   │   │   ├── help.cpython-313.pyc
+│   │       │   │   │   │   ├── index.cpython-313.pyc
+│   │       │   │   │   │   ├── inspect.cpython-313.pyc
+│   │       │   │   │   │   ├── install.cpython-313.pyc
+│   │       │   │   │   │   ├── list.cpython-313.pyc
+│   │       │   │   │   │   ├── search.cpython-313.pyc
+│   │       │   │   │   │   ├── show.cpython-313.pyc
+│   │       │   │   │   │   ├── uninstall.cpython-313.pyc
+│   │       │   │   │   │   └── wheel.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── cache.py
+│   │       │   │   │   ├── check.py
+│   │       │   │   │   ├── completion.py
+│   │       │   │   │   ├── configuration.py
+│   │       │   │   │   ├── debug.py
+│   │       │   │   │   ├── download.py
+│   │       │   │   │   ├── freeze.py
+│   │       │   │   │   ├── hash.py
+│   │       │   │   │   ├── help.py
+│   │       │   │   │   ├── index.py
+│   │       │   │   │   ├── inspect.py
+│   │       │   │   │   ├── install.py
+│   │       │   │   │   ├── list.py
+│   │       │   │   │   ├── search.py
+│   │       │   │   │   ├── show.py
+│   │       │   │   │   ├── uninstall.py
+│   │       │   │   │   └── wheel.py
+│   │       │   │   ├── distributions
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── base.cpython-313.pyc
+│   │       │   │   │   │   ├── installed.cpython-313.pyc
+│   │       │   │   │   │   ├── sdist.cpython-313.pyc
+│   │       │   │   │   │   └── wheel.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── base.py
+│   │       │   │   │   ├── installed.py
+│   │       │   │   │   ├── sdist.py
+│   │       │   │   │   └── wheel.py
+│   │       │   │   ├── index
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── collector.cpython-313.pyc
+│   │       │   │   │   │   ├── package_finder.cpython-313.pyc
+│   │       │   │   │   │   └── sources.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── collector.py
+│   │       │   │   │   ├── package_finder.py
+│   │       │   │   │   └── sources.py
+│   │       │   │   ├── locations
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── _distutils.cpython-313.pyc
+│   │       │   │   │   │   ├── _sysconfig.cpython-313.pyc
+│   │       │   │   │   │   └── base.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── _distutils.py
+│   │       │   │   │   ├── _sysconfig.py
+│   │       │   │   │   └── base.py
+│   │       │   │   ├── metadata
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── _json.cpython-313.pyc
+│   │       │   │   │   │   ├── base.cpython-313.pyc
+│   │       │   │   │   │   └── pkg_resources.cpython-313.pyc
+│   │       │   │   │   ├── importlib
+│   │       │   │   │   │   ├── __pycache__
+│   │       │   │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   │   ├── _compat.cpython-313.pyc
+│   │       │   │   │   │   │   ├── _dists.cpython-313.pyc
+│   │       │   │   │   │   │   └── _envs.cpython-313.pyc
+│   │       │   │   │   │   ├── __init__.py
+│   │       │   │   │   │   ├── _compat.py
+│   │       │   │   │   │   ├── _dists.py
+│   │       │   │   │   │   └── _envs.py
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── _json.py
+│   │       │   │   │   ├── base.py
+│   │       │   │   │   └── pkg_resources.py
+│   │       │   │   ├── models
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── candidate.cpython-313.pyc
+│   │       │   │   │   │   ├── direct_url.cpython-313.pyc
+│   │       │   │   │   │   ├── format_control.cpython-313.pyc
+│   │       │   │   │   │   ├── index.cpython-313.pyc
+│   │       │   │   │   │   ├── installation_report.cpython-313.pyc
+│   │       │   │   │   │   ├── link.cpython-313.pyc
+│   │       │   │   │   │   ├── scheme.cpython-313.pyc
+│   │       │   │   │   │   ├── search_scope.cpython-313.pyc
+│   │       │   │   │   │   ├── selection_prefs.cpython-313.pyc
+│   │       │   │   │   │   ├── target_python.cpython-313.pyc
+│   │       │   │   │   │   └── wheel.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── candidate.py
+│   │       │   │   │   ├── direct_url.py
+│   │       │   │   │   ├── format_control.py
+│   │       │   │   │   ├── index.py
+│   │       │   │   │   ├── installation_report.py
+│   │       │   │   │   ├── link.py
+│   │       │   │   │   ├── scheme.py
+│   │       │   │   │   ├── search_scope.py
+│   │       │   │   │   ├── selection_prefs.py
+│   │       │   │   │   ├── target_python.py
+│   │       │   │   │   └── wheel.py
+│   │       │   │   ├── network
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── auth.cpython-313.pyc
+│   │       │   │   │   │   ├── cache.cpython-313.pyc
+│   │       │   │   │   │   ├── download.cpython-313.pyc
+│   │       │   │   │   │   ├── lazy_wheel.cpython-313.pyc
+│   │       │   │   │   │   ├── session.cpython-313.pyc
+│   │       │   │   │   │   ├── utils.cpython-313.pyc
+│   │       │   │   │   │   └── xmlrpc.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── auth.py
+│   │       │   │   │   ├── cache.py
+│   │       │   │   │   ├── download.py
+│   │       │   │   │   ├── lazy_wheel.py
+│   │       │   │   │   ├── session.py
+│   │       │   │   │   ├── utils.py
+│   │       │   │   │   └── xmlrpc.py
+│   │       │   │   ├── operations
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── check.cpython-313.pyc
+│   │       │   │   │   │   ├── freeze.cpython-313.pyc
+│   │       │   │   │   │   └── prepare.cpython-313.pyc
+│   │       │   │   │   ├── build
+│   │       │   │   │   │   ├── __pycache__
+│   │       │   │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   │   ├── build_tracker.cpython-313.pyc
+│   │       │   │   │   │   │   ├── metadata_editable.cpython-313.pyc
+│   │       │   │   │   │   │   ├── metadata_legacy.cpython-313.pyc
+│   │       │   │   │   │   │   ├── metadata.cpython-313.pyc
+│   │       │   │   │   │   │   ├── wheel_editable.cpython-313.pyc
+│   │       │   │   │   │   │   ├── wheel_legacy.cpython-313.pyc
+│   │       │   │   │   │   │   └── wheel.cpython-313.pyc
+│   │       │   │   │   │   ├── __init__.py
+│   │       │   │   │   │   ├── build_tracker.py
+│   │       │   │   │   │   ├── metadata_editable.py
+│   │       │   │   │   │   ├── metadata_legacy.py
+│   │       │   │   │   │   ├── metadata.py
+│   │       │   │   │   │   ├── wheel_editable.py
+│   │       │   │   │   │   ├── wheel_legacy.py
+│   │       │   │   │   │   └── wheel.py
+│   │       │   │   │   ├── install
+│   │       │   │   │   │   ├── __pycache__
+│   │       │   │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   │   ├── editable_legacy.cpython-313.pyc
+│   │       │   │   │   │   │   └── wheel.cpython-313.pyc
+│   │       │   │   │   │   ├── __init__.py
+│   │       │   │   │   │   ├── editable_legacy.py
+│   │       │   │   │   │   └── wheel.py
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── check.py
+│   │       │   │   │   ├── freeze.py
+│   │       │   │   │   └── prepare.py
+│   │       │   │   ├── req
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── constructors.cpython-313.pyc
+│   │       │   │   │   │   ├── req_file.cpython-313.pyc
+│   │       │   │   │   │   ├── req_install.cpython-313.pyc
+│   │       │   │   │   │   ├── req_set.cpython-313.pyc
+│   │       │   │   │   │   └── req_uninstall.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── constructors.py
+│   │       │   │   │   ├── req_file.py
+│   │       │   │   │   ├── req_install.py
+│   │       │   │   │   ├── req_set.py
+│   │       │   │   │   └── req_uninstall.py
+│   │       │   │   ├── resolution
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   └── base.cpython-313.pyc
+│   │       │   │   │   ├── legacy
+│   │       │   │   │   │   ├── __pycache__
+│   │       │   │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   │   └── resolver.cpython-313.pyc
+│   │       │   │   │   │   ├── __init__.py
+│   │       │   │   │   │   └── resolver.py
+│   │       │   │   │   ├── resolvelib
+│   │       │   │   │   │   ├── __pycache__
+│   │       │   │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   │   ├── base.cpython-313.pyc
+│   │       │   │   │   │   │   ├── candidates.cpython-313.pyc
+│   │       │   │   │   │   │   ├── factory.cpython-313.pyc
+│   │       │   │   │   │   │   ├── found_candidates.cpython-313.pyc
+│   │       │   │   │   │   │   ├── provider.cpython-313.pyc
+│   │       │   │   │   │   │   ├── reporter.cpython-313.pyc
+│   │       │   │   │   │   │   ├── requirements.cpython-313.pyc
+│   │       │   │   │   │   │   └── resolver.cpython-313.pyc
+│   │       │   │   │   │   ├── __init__.py
+│   │       │   │   │   │   ├── base.py
+│   │       │   │   │   │   ├── candidates.py
+│   │       │   │   │   │   ├── factory.py
+│   │       │   │   │   │   ├── found_candidates.py
+│   │       │   │   │   │   ├── provider.py
+│   │       │   │   │   │   ├── reporter.py
+│   │       │   │   │   │   ├── requirements.py
+│   │       │   │   │   │   └── resolver.py
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   └── base.py
+│   │       │   │   ├── utils
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── _jaraco_text.cpython-313.pyc
+│   │       │   │   │   │   ├── _log.cpython-313.pyc
+│   │       │   │   │   │   ├── appdirs.cpython-313.pyc
+│   │       │   │   │   │   ├── compat.cpython-313.pyc
+│   │       │   │   │   │   ├── compatibility_tags.cpython-313.pyc
+│   │       │   │   │   │   ├── datetime.cpython-313.pyc
+│   │       │   │   │   │   ├── deprecation.cpython-313.pyc
+│   │       │   │   │   │   ├── direct_url_helpers.cpython-313.pyc
+│   │       │   │   │   │   ├── egg_link.cpython-313.pyc
+│   │       │   │   │   │   ├── encoding.cpython-313.pyc
+│   │       │   │   │   │   ├── entrypoints.cpython-313.pyc
+│   │       │   │   │   │   ├── filesystem.cpython-313.pyc
+│   │       │   │   │   │   ├── filetypes.cpython-313.pyc
+│   │       │   │   │   │   ├── glibc.cpython-313.pyc
+│   │       │   │   │   │   ├── hashes.cpython-313.pyc
+│   │       │   │   │   │   ├── logging.cpython-313.pyc
+│   │       │   │   │   │   ├── misc.cpython-313.pyc
+│   │       │   │   │   │   ├── packaging.cpython-313.pyc
+│   │       │   │   │   │   ├── retry.cpython-313.pyc
+│   │       │   │   │   │   ├── setuptools_build.cpython-313.pyc
+│   │       │   │   │   │   ├── subprocess.cpython-313.pyc
+│   │       │   │   │   │   ├── temp_dir.cpython-313.pyc
+│   │       │   │   │   │   ├── unpacking.cpython-313.pyc
+│   │       │   │   │   │   ├── urls.cpython-313.pyc
+│   │       │   │   │   │   ├── virtualenv.cpython-313.pyc
+│   │       │   │   │   │   └── wheel.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── _jaraco_text.py
+│   │       │   │   │   ├── _log.py
+│   │       │   │   │   ├── appdirs.py
+│   │       │   │   │   ├── compat.py
+│   │       │   │   │   ├── compatibility_tags.py
+│   │       │   │   │   ├── datetime.py
+│   │       │   │   │   ├── deprecation.py
+│   │       │   │   │   ├── direct_url_helpers.py
+│   │       │   │   │   ├── egg_link.py
+│   │       │   │   │   ├── encoding.py
+│   │       │   │   │   ├── entrypoints.py
+│   │       │   │   │   ├── filesystem.py
+│   │       │   │   │   ├── filetypes.py
+│   │       │   │   │   ├── glibc.py
+│   │       │   │   │   ├── hashes.py
+│   │       │   │   │   ├── logging.py
+│   │       │   │   │   ├── misc.py
+│   │       │   │   │   ├── packaging.py
+│   │       │   │   │   ├── retry.py
+│   │       │   │   │   ├── setuptools_build.py
+│   │       │   │   │   ├── subprocess.py
+│   │       │   │   │   ├── temp_dir.py
+│   │       │   │   │   ├── unpacking.py
+│   │       │   │   │   ├── urls.py
+│   │       │   │   │   ├── virtualenv.py
+│   │       │   │   │   └── wheel.py
+│   │       │   │   ├── vcs
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── bazaar.cpython-313.pyc
+│   │       │   │   │   │   ├── git.cpython-313.pyc
+│   │       │   │   │   │   ├── mercurial.cpython-313.pyc
+│   │       │   │   │   │   ├── subversion.cpython-313.pyc
+│   │       │   │   │   │   └── versioncontrol.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── bazaar.py
+│   │       │   │   │   ├── git.py
+│   │       │   │   │   ├── mercurial.py
+│   │       │   │   │   ├── subversion.py
+│   │       │   │   │   └── versioncontrol.py
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── build_env.py
+│   │       │   │   ├── cache.py
+│   │       │   │   ├── configuration.py
+│   │       │   │   ├── exceptions.py
+│   │       │   │   ├── main.py
+│   │       │   │   ├── pyproject.py
+│   │       │   │   ├── self_outdated_check.py
+│   │       │   │   └── wheel_builder.py
+│   │       │   ├── _vendor
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   └── typing_extensions.cpython-313.pyc
+│   │       │   │   ├── cachecontrol
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── _cmd.cpython-313.pyc
+│   │       │   │   │   │   ├── adapter.cpython-313.pyc
+│   │       │   │   │   │   ├── cache.cpython-313.pyc
+│   │       │   │   │   │   ├── controller.cpython-313.pyc
+│   │       │   │   │   │   ├── filewrapper.cpython-313.pyc
+│   │       │   │   │   │   ├── heuristics.cpython-313.pyc
+│   │       │   │   │   │   ├── serialize.cpython-313.pyc
+│   │       │   │   │   │   └── wrapper.cpython-313.pyc
+│   │       │   │   │   ├── caches
+│   │       │   │   │   │   ├── __pycache__
+│   │       │   │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   │   ├── file_cache.cpython-313.pyc
+│   │       │   │   │   │   │   └── redis_cache.cpython-313.pyc
+│   │       │   │   │   │   ├── __init__.py
+│   │       │   │   │   │   ├── file_cache.py
+│   │       │   │   │   │   └── redis_cache.py
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── _cmd.py
+│   │       │   │   │   ├── adapter.py
+│   │       │   │   │   ├── cache.py
+│   │       │   │   │   ├── controller.py
+│   │       │   │   │   ├── filewrapper.py
+│   │       │   │   │   ├── heuristics.py
+│   │       │   │   │   ├── py.typed
+│   │       │   │   │   ├── serialize.py
+│   │       │   │   │   └── wrapper.py
+│   │       │   │   ├── certifi
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── __main__.cpython-313.pyc
+│   │       │   │   │   │   └── core.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── __main__.py
+│   │       │   │   │   ├── cacert.pem
+│   │       │   │   │   ├── core.py
+│   │       │   │   │   └── py.typed
+│   │       │   │   ├── distlib
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── compat.cpython-313.pyc
+│   │       │   │   │   │   ├── database.cpython-313.pyc
+│   │       │   │   │   │   ├── index.cpython-313.pyc
+│   │       │   │   │   │   ├── locators.cpython-313.pyc
+│   │       │   │   │   │   ├── manifest.cpython-313.pyc
+│   │       │   │   │   │   ├── markers.cpython-313.pyc
+│   │       │   │   │   │   ├── metadata.cpython-313.pyc
+│   │       │   │   │   │   ├── resources.cpython-313.pyc
+│   │       │   │   │   │   ├── scripts.cpython-313.pyc
+│   │       │   │   │   │   ├── util.cpython-313.pyc
+│   │       │   │   │   │   ├── version.cpython-313.pyc
+│   │       │   │   │   │   └── wheel.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── compat.py
+│   │       │   │   │   ├── database.py
+│   │       │   │   │   ├── index.py
+│   │       │   │   │   ├── locators.py
+│   │       │   │   │   ├── manifest.py
+│   │       │   │   │   ├── markers.py
+│   │       │   │   │   ├── metadata.py
+│   │       │   │   │   ├── resources.py
+│   │       │   │   │   ├── scripts.py
+│   │       │   │   │   ├── t32.exe
+│   │       │   │   │   ├── t64-arm.exe
+│   │       │   │   │   ├── t64.exe
+│   │       │   │   │   ├── util.py
+│   │       │   │   │   ├── version.py
+│   │       │   │   │   ├── w32.exe
+│   │       │   │   │   ├── w64-arm.exe
+│   │       │   │   │   ├── w64.exe
+│   │       │   │   │   └── wheel.py
+│   │       │   │   ├── distro
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── __main__.cpython-313.pyc
+│   │       │   │   │   │   └── distro.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── __main__.py
+│   │       │   │   │   ├── distro.py
+│   │       │   │   │   └── py.typed
+│   │       │   │   ├── idna
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── codec.cpython-313.pyc
+│   │       │   │   │   │   ├── compat.cpython-313.pyc
+│   │       │   │   │   │   ├── core.cpython-313.pyc
+│   │       │   │   │   │   ├── idnadata.cpython-313.pyc
+│   │       │   │   │   │   ├── intranges.cpython-313.pyc
+│   │       │   │   │   │   ├── package_data.cpython-313.pyc
+│   │       │   │   │   │   └── uts46data.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── codec.py
+│   │       │   │   │   ├── compat.py
+│   │       │   │   │   ├── core.py
+│   │       │   │   │   ├── idnadata.py
+│   │       │   │   │   ├── intranges.py
+│   │       │   │   │   ├── package_data.py
+│   │       │   │   │   ├── py.typed
+│   │       │   │   │   └── uts46data.py
+│   │       │   │   ├── msgpack
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── exceptions.cpython-313.pyc
+│   │       │   │   │   │   ├── ext.cpython-313.pyc
+│   │       │   │   │   │   └── fallback.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── exceptions.py
+│   │       │   │   │   ├── ext.py
+│   │       │   │   │   └── fallback.py
+│   │       │   │   ├── packaging
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── _elffile.cpython-313.pyc
+│   │       │   │   │   │   ├── _manylinux.cpython-313.pyc
+│   │       │   │   │   │   ├── _musllinux.cpython-313.pyc
+│   │       │   │   │   │   ├── _parser.cpython-313.pyc
+│   │       │   │   │   │   ├── _structures.cpython-313.pyc
+│   │       │   │   │   │   ├── _tokenizer.cpython-313.pyc
+│   │       │   │   │   │   ├── markers.cpython-313.pyc
+│   │       │   │   │   │   ├── metadata.cpython-313.pyc
+│   │       │   │   │   │   ├── requirements.cpython-313.pyc
+│   │       │   │   │   │   ├── specifiers.cpython-313.pyc
+│   │       │   │   │   │   ├── tags.cpython-313.pyc
+│   │       │   │   │   │   ├── utils.cpython-313.pyc
+│   │       │   │   │   │   └── version.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── _elffile.py
+│   │       │   │   │   ├── _manylinux.py
+│   │       │   │   │   ├── _musllinux.py
+│   │       │   │   │   ├── _parser.py
+│   │       │   │   │   ├── _structures.py
+│   │       │   │   │   ├── _tokenizer.py
+│   │       │   │   │   ├── markers.py
+│   │       │   │   │   ├── metadata.py
+│   │       │   │   │   ├── py.typed
+│   │       │   │   │   ├── requirements.py
+│   │       │   │   │   ├── specifiers.py
+│   │       │   │   │   ├── tags.py
+│   │       │   │   │   ├── utils.py
+│   │       │   │   │   └── version.py
+│   │       │   │   ├── pkg_resources
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   └── __init__.cpython-313.pyc
+│   │       │   │   │   └── __init__.py
+│   │       │   │   ├── platformdirs
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── __main__.cpython-313.pyc
+│   │       │   │   │   │   ├── android.cpython-313.pyc
+│   │       │   │   │   │   ├── api.cpython-313.pyc
+│   │       │   │   │   │   ├── macos.cpython-313.pyc
+│   │       │   │   │   │   ├── unix.cpython-313.pyc
+│   │       │   │   │   │   ├── version.cpython-313.pyc
+│   │       │   │   │   │   └── windows.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── __main__.py
+│   │       │   │   │   ├── android.py
+│   │       │   │   │   ├── api.py
+│   │       │   │   │   ├── macos.py
+│   │       │   │   │   ├── py.typed
+│   │       │   │   │   ├── unix.py
+│   │       │   │   │   ├── version.py
+│   │       │   │   │   └── windows.py
+│   │       │   │   ├── pygments
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── __main__.cpython-313.pyc
+│   │       │   │   │   │   ├── cmdline.cpython-313.pyc
+│   │       │   │   │   │   ├── console.cpython-313.pyc
+│   │       │   │   │   │   ├── filter.cpython-313.pyc
+│   │       │   │   │   │   ├── formatter.cpython-313.pyc
+│   │       │   │   │   │   ├── lexer.cpython-313.pyc
+│   │       │   │   │   │   ├── modeline.cpython-313.pyc
+│   │       │   │   │   │   ├── plugin.cpython-313.pyc
+│   │       │   │   │   │   ├── regexopt.cpython-313.pyc
+│   │       │   │   │   │   ├── scanner.cpython-313.pyc
+│   │       │   │   │   │   ├── sphinxext.cpython-313.pyc
+│   │       │   │   │   │   ├── style.cpython-313.pyc
+│   │       │   │   │   │   ├── token.cpython-313.pyc
+│   │       │   │   │   │   ├── unistring.cpython-313.pyc
+│   │       │   │   │   │   └── util.cpython-313.pyc
+│   │       │   │   │   ├── filters
+│   │       │   │   │   │   ├── __pycache__
+│   │       │   │   │   │   │   └── __init__.cpython-313.pyc
+│   │       │   │   │   │   └── __init__.py
+│   │       │   │   │   ├── formatters
+│   │       │   │   │   │   ├── __pycache__
+│   │       │   │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   │   ├── _mapping.cpython-313.pyc
+│   │       │   │   │   │   │   ├── bbcode.cpython-313.pyc
+│   │       │   │   │   │   │   ├── groff.cpython-313.pyc
+│   │       │   │   │   │   │   ├── html.cpython-313.pyc
+│   │       │   │   │   │   │   ├── img.cpython-313.pyc
+│   │       │   │   │   │   │   ├── irc.cpython-313.pyc
+│   │       │   │   │   │   │   ├── latex.cpython-313.pyc
+│   │       │   │   │   │   │   ├── other.cpython-313.pyc
+│   │       │   │   │   │   │   ├── pangomarkup.cpython-313.pyc
+│   │       │   │   │   │   │   ├── rtf.cpython-313.pyc
+│   │       │   │   │   │   │   ├── svg.cpython-313.pyc
+│   │       │   │   │   │   │   ├── terminal.cpython-313.pyc
+│   │       │   │   │   │   │   └── terminal256.cpython-313.pyc
+│   │       │   │   │   │   ├── __init__.py
+│   │       │   │   │   │   ├── _mapping.py
+│   │       │   │   │   │   ├── bbcode.py
+│   │       │   │   │   │   ├── groff.py
+│   │       │   │   │   │   ├── html.py
+│   │       │   │   │   │   ├── img.py
+│   │       │   │   │   │   ├── irc.py
+│   │       │   │   │   │   ├── latex.py
+│   │       │   │   │   │   ├── other.py
+│   │       │   │   │   │   ├── pangomarkup.py
+│   │       │   │   │   │   ├── rtf.py
+│   │       │   │   │   │   ├── svg.py
+│   │       │   │   │   │   ├── terminal.py
+│   │       │   │   │   │   └── terminal256.py
+│   │       │   │   │   ├── lexers
+│   │       │   │   │   │   ├── __pycache__
+│   │       │   │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   │   ├── _mapping.cpython-313.pyc
+│   │       │   │   │   │   │   └── python.cpython-313.pyc
+│   │       │   │   │   │   ├── __init__.py
+│   │       │   │   │   │   ├── _mapping.py
+│   │       │   │   │   │   └── python.py
+│   │       │   │   │   ├── styles
+│   │       │   │   │   │   ├── __pycache__
+│   │       │   │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   │   └── _mapping.cpython-313.pyc
+│   │       │   │   │   │   ├── __init__.py
+│   │       │   │   │   │   └── _mapping.py
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── __main__.py
+│   │       │   │   │   ├── cmdline.py
+│   │       │   │   │   ├── console.py
+│   │       │   │   │   ├── filter.py
+│   │       │   │   │   ├── formatter.py
+│   │       │   │   │   ├── lexer.py
+│   │       │   │   │   ├── modeline.py
+│   │       │   │   │   ├── plugin.py
+│   │       │   │   │   ├── regexopt.py
+│   │       │   │   │   ├── scanner.py
+│   │       │   │   │   ├── sphinxext.py
+│   │       │   │   │   ├── style.py
+│   │       │   │   │   ├── token.py
+│   │       │   │   │   ├── unistring.py
+│   │       │   │   │   └── util.py
+│   │       │   │   ├── pyproject_hooks
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── _compat.cpython-313.pyc
+│   │       │   │   │   │   └── _impl.cpython-313.pyc
+│   │       │   │   │   ├── _in_process
+│   │       │   │   │   │   ├── __pycache__
+│   │       │   │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   │   └── _in_process.cpython-313.pyc
+│   │       │   │   │   │   ├── __init__.py
+│   │       │   │   │   │   └── _in_process.py
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── _compat.py
+│   │       │   │   │   └── _impl.py
+│   │       │   │   ├── requests
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── __version__.cpython-313.pyc
+│   │       │   │   │   │   ├── _internal_utils.cpython-313.pyc
+│   │       │   │   │   │   ├── adapters.cpython-313.pyc
+│   │       │   │   │   │   ├── api.cpython-313.pyc
+│   │       │   │   │   │   ├── auth.cpython-313.pyc
+│   │       │   │   │   │   ├── certs.cpython-313.pyc
+│   │       │   │   │   │   ├── compat.cpython-313.pyc
+│   │       │   │   │   │   ├── cookies.cpython-313.pyc
+│   │       │   │   │   │   ├── exceptions.cpython-313.pyc
+│   │       │   │   │   │   ├── help.cpython-313.pyc
+│   │       │   │   │   │   ├── hooks.cpython-313.pyc
+│   │       │   │   │   │   ├── models.cpython-313.pyc
+│   │       │   │   │   │   ├── packages.cpython-313.pyc
+│   │       │   │   │   │   ├── sessions.cpython-313.pyc
+│   │       │   │   │   │   ├── status_codes.cpython-313.pyc
+│   │       │   │   │   │   ├── structures.cpython-313.pyc
+│   │       │   │   │   │   └── utils.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── __version__.py
+│   │       │   │   │   ├── _internal_utils.py
+│   │       │   │   │   ├── adapters.py
+│   │       │   │   │   ├── api.py
+│   │       │   │   │   ├── auth.py
+│   │       │   │   │   ├── certs.py
+│   │       │   │   │   ├── compat.py
+│   │       │   │   │   ├── cookies.py
+│   │       │   │   │   ├── exceptions.py
+│   │       │   │   │   ├── help.py
+│   │       │   │   │   ├── hooks.py
+│   │       │   │   │   ├── models.py
+│   │       │   │   │   ├── packages.py
+│   │       │   │   │   ├── sessions.py
+│   │       │   │   │   ├── status_codes.py
+│   │       │   │   │   ├── structures.py
+│   │       │   │   │   └── utils.py
+│   │       │   │   ├── resolvelib
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── providers.cpython-313.pyc
+│   │       │   │   │   │   ├── reporters.cpython-313.pyc
+│   │       │   │   │   │   ├── resolvers.cpython-313.pyc
+│   │       │   │   │   │   └── structs.cpython-313.pyc
+│   │       │   │   │   ├── compat
+│   │       │   │   │   │   ├── __pycache__
+│   │       │   │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   │   └── collections_abc.cpython-313.pyc
+│   │       │   │   │   │   ├── __init__.py
+│   │       │   │   │   │   └── collections_abc.py
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── providers.py
+│   │       │   │   │   ├── py.typed
+│   │       │   │   │   ├── reporters.py
+│   │       │   │   │   ├── resolvers.py
+│   │       │   │   │   └── structs.py
+│   │       │   │   ├── rich
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── __main__.cpython-313.pyc
+│   │       │   │   │   │   ├── _cell_widths.cpython-313.pyc
+│   │       │   │   │   │   ├── _emoji_codes.cpython-313.pyc
+│   │       │   │   │   │   ├── _emoji_replace.cpython-313.pyc
+│   │       │   │   │   │   ├── _export_format.cpython-313.pyc
+│   │       │   │   │   │   ├── _extension.cpython-313.pyc
+│   │       │   │   │   │   ├── _fileno.cpython-313.pyc
+│   │       │   │   │   │   ├── _inspect.cpython-313.pyc
+│   │       │   │   │   │   ├── _log_render.cpython-313.pyc
+│   │       │   │   │   │   ├── _loop.cpython-313.pyc
+│   │       │   │   │   │   ├── _null_file.cpython-313.pyc
+│   │       │   │   │   │   ├── _palettes.cpython-313.pyc
+│   │       │   │   │   │   ├── _pick.cpython-313.pyc
+│   │       │   │   │   │   ├── _ratio.cpython-313.pyc
+│   │       │   │   │   │   ├── _spinners.cpython-313.pyc
+│   │       │   │   │   │   ├── _stack.cpython-313.pyc
+│   │       │   │   │   │   ├── _timer.cpython-313.pyc
+│   │       │   │   │   │   ├── _win32_console.cpython-313.pyc
+│   │       │   │   │   │   ├── _windows_renderer.cpython-313.pyc
+│   │       │   │   │   │   ├── _windows.cpython-313.pyc
+│   │       │   │   │   │   ├── _wrap.cpython-313.pyc
+│   │       │   │   │   │   ├── abc.cpython-313.pyc
+│   │       │   │   │   │   ├── align.cpython-313.pyc
+│   │       │   │   │   │   ├── ansi.cpython-313.pyc
+│   │       │   │   │   │   ├── bar.cpython-313.pyc
+│   │       │   │   │   │   ├── box.cpython-313.pyc
+│   │       │   │   │   │   ├── cells.cpython-313.pyc
+│   │       │   │   │   │   ├── color_triplet.cpython-313.pyc
+│   │       │   │   │   │   ├── color.cpython-313.pyc
+│   │       │   │   │   │   ├── columns.cpython-313.pyc
+│   │       │   │   │   │   ├── console.cpython-313.pyc
+│   │       │   │   │   │   ├── constrain.cpython-313.pyc
+│   │       │   │   │   │   ├── containers.cpython-313.pyc
+│   │       │   │   │   │   ├── control.cpython-313.pyc
+│   │       │   │   │   │   ├── default_styles.cpython-313.pyc
+│   │       │   │   │   │   ├── diagnose.cpython-313.pyc
+│   │       │   │   │   │   ├── emoji.cpython-313.pyc
+│   │       │   │   │   │   ├── errors.cpython-313.pyc
+│   │       │   │   │   │   ├── file_proxy.cpython-313.pyc
+│   │       │   │   │   │   ├── filesize.cpython-313.pyc
+│   │       │   │   │   │   ├── highlighter.cpython-313.pyc
+│   │       │   │   │   │   ├── json.cpython-313.pyc
+│   │       │   │   │   │   ├── jupyter.cpython-313.pyc
+│   │       │   │   │   │   ├── layout.cpython-313.pyc
+│   │       │   │   │   │   ├── live_render.cpython-313.pyc
+│   │       │   │   │   │   ├── live.cpython-313.pyc
+│   │       │   │   │   │   ├── logging.cpython-313.pyc
+│   │       │   │   │   │   ├── markup.cpython-313.pyc
+│   │       │   │   │   │   ├── measure.cpython-313.pyc
+│   │       │   │   │   │   ├── padding.cpython-313.pyc
+│   │       │   │   │   │   ├── pager.cpython-313.pyc
+│   │       │   │   │   │   ├── palette.cpython-313.pyc
+│   │       │   │   │   │   ├── panel.cpython-313.pyc
+│   │       │   │   │   │   ├── pretty.cpython-313.pyc
+│   │       │   │   │   │   ├── progress_bar.cpython-313.pyc
+│   │       │   │   │   │   ├── progress.cpython-313.pyc
+│   │       │   │   │   │   ├── prompt.cpython-313.pyc
+│   │       │   │   │   │   ├── protocol.cpython-313.pyc
+│   │       │   │   │   │   ├── region.cpython-313.pyc
+│   │       │   │   │   │   ├── repr.cpython-313.pyc
+│   │       │   │   │   │   ├── rule.cpython-313.pyc
+│   │       │   │   │   │   ├── scope.cpython-313.pyc
+│   │       │   │   │   │   ├── screen.cpython-313.pyc
+│   │       │   │   │   │   ├── segment.cpython-313.pyc
+│   │       │   │   │   │   ├── spinner.cpython-313.pyc
+│   │       │   │   │   │   ├── status.cpython-313.pyc
+│   │       │   │   │   │   ├── style.cpython-313.pyc
+│   │       │   │   │   │   ├── styled.cpython-313.pyc
+│   │       │   │   │   │   ├── syntax.cpython-313.pyc
+│   │       │   │   │   │   ├── table.cpython-313.pyc
+│   │       │   │   │   │   ├── terminal_theme.cpython-313.pyc
+│   │       │   │   │   │   ├── text.cpython-313.pyc
+│   │       │   │   │   │   ├── theme.cpython-313.pyc
+│   │       │   │   │   │   ├── themes.cpython-313.pyc
+│   │       │   │   │   │   ├── traceback.cpython-313.pyc
+│   │       │   │   │   │   └── tree.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── __main__.py
+│   │       │   │   │   ├── _cell_widths.py
+│   │       │   │   │   ├── _emoji_codes.py
+│   │       │   │   │   ├── _emoji_replace.py
+│   │       │   │   │   ├── _export_format.py
+│   │       │   │   │   ├── _extension.py
+│   │       │   │   │   ├── _fileno.py
+│   │       │   │   │   ├── _inspect.py
+│   │       │   │   │   ├── _log_render.py
+│   │       │   │   │   ├── _loop.py
+│   │       │   │   │   ├── _null_file.py
+│   │       │   │   │   ├── _palettes.py
+│   │       │   │   │   ├── _pick.py
+│   │       │   │   │   ├── _ratio.py
+│   │       │   │   │   ├── _spinners.py
+│   │       │   │   │   ├── _stack.py
+│   │       │   │   │   ├── _timer.py
+│   │       │   │   │   ├── _win32_console.py
+│   │       │   │   │   ├── _windows_renderer.py
+│   │       │   │   │   ├── _windows.py
+│   │       │   │   │   ├── _wrap.py
+│   │       │   │   │   ├── abc.py
+│   │       │   │   │   ├── align.py
+│   │       │   │   │   ├── ansi.py
+│   │       │   │   │   ├── bar.py
+│   │       │   │   │   ├── box.py
+│   │       │   │   │   ├── cells.py
+│   │       │   │   │   ├── color_triplet.py
+│   │       │   │   │   ├── color.py
+│   │       │   │   │   ├── columns.py
+│   │       │   │   │   ├── console.py
+│   │       │   │   │   ├── constrain.py
+│   │       │   │   │   ├── containers.py
+│   │       │   │   │   ├── control.py
+│   │       │   │   │   ├── default_styles.py
+│   │       │   │   │   ├── diagnose.py
+│   │       │   │   │   ├── emoji.py
+│   │       │   │   │   ├── errors.py
+│   │       │   │   │   ├── file_proxy.py
+│   │       │   │   │   ├── filesize.py
+│   │       │   │   │   ├── highlighter.py
+│   │       │   │   │   ├── json.py
+│   │       │   │   │   ├── jupyter.py
+│   │       │   │   │   ├── layout.py
+│   │       │   │   │   ├── live_render.py
+│   │       │   │   │   ├── live.py
+│   │       │   │   │   ├── logging.py
+│   │       │   │   │   ├── markup.py
+│   │       │   │   │   ├── measure.py
+│   │       │   │   │   ├── padding.py
+│   │       │   │   │   ├── pager.py
+│   │       │   │   │   ├── palette.py
+│   │       │   │   │   ├── panel.py
+│   │       │   │   │   ├── pretty.py
+│   │       │   │   │   ├── progress_bar.py
+│   │       │   │   │   ├── progress.py
+│   │       │   │   │   ├── prompt.py
+│   │       │   │   │   ├── protocol.py
+│   │       │   │   │   ├── py.typed
+│   │       │   │   │   ├── region.py
+│   │       │   │   │   ├── repr.py
+│   │       │   │   │   ├── rule.py
+│   │       │   │   │   ├── scope.py
+│   │       │   │   │   ├── screen.py
+│   │       │   │   │   ├── segment.py
+│   │       │   │   │   ├── spinner.py
+│   │       │   │   │   ├── status.py
+│   │       │   │   │   ├── style.py
+│   │       │   │   │   ├── styled.py
+│   │       │   │   │   ├── syntax.py
+│   │       │   │   │   ├── table.py
+│   │       │   │   │   ├── terminal_theme.py
+│   │       │   │   │   ├── text.py
+│   │       │   │   │   ├── theme.py
+│   │       │   │   │   ├── themes.py
+│   │       │   │   │   ├── traceback.py
+│   │       │   │   │   └── tree.py
+│   │       │   │   ├── tomli
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── _parser.cpython-313.pyc
+│   │       │   │   │   │   ├── _re.cpython-313.pyc
+│   │       │   │   │   │   └── _types.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── _parser.py
+│   │       │   │   │   ├── _re.py
+│   │       │   │   │   ├── _types.py
+│   │       │   │   │   └── py.typed
+│   │       │   │   ├── truststore
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── _api.cpython-313.pyc
+│   │       │   │   │   │   ├── _macos.cpython-313.pyc
+│   │       │   │   │   │   ├── _openssl.cpython-313.pyc
+│   │       │   │   │   │   ├── _ssl_constants.cpython-313.pyc
+│   │       │   │   │   │   └── _windows.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── _api.py
+│   │       │   │   │   ├── _macos.py
+│   │       │   │   │   ├── _openssl.py
+│   │       │   │   │   ├── _ssl_constants.py
+│   │       │   │   │   ├── _windows.py
+│   │       │   │   │   └── py.typed
+│   │       │   │   ├── urllib3
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── _collections.cpython-313.pyc
+│   │       │   │   │   │   ├── _version.cpython-313.pyc
+│   │       │   │   │   │   ├── connection.cpython-313.pyc
+│   │       │   │   │   │   ├── connectionpool.cpython-313.pyc
+│   │       │   │   │   │   ├── exceptions.cpython-313.pyc
+│   │       │   │   │   │   ├── fields.cpython-313.pyc
+│   │       │   │   │   │   ├── filepost.cpython-313.pyc
+│   │       │   │   │   │   ├── poolmanager.cpython-313.pyc
+│   │       │   │   │   │   ├── request.cpython-313.pyc
+│   │       │   │   │   │   └── response.cpython-313.pyc
+│   │       │   │   │   ├── contrib
+│   │       │   │   │   │   ├── __pycache__
+│   │       │   │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   │   ├── _appengine_environ.cpython-313.pyc
+│   │       │   │   │   │   │   ├── appengine.cpython-313.pyc
+│   │       │   │   │   │   │   ├── ntlmpool.cpython-313.pyc
+│   │       │   │   │   │   │   ├── pyopenssl.cpython-313.pyc
+│   │       │   │   │   │   │   ├── securetransport.cpython-313.pyc
+│   │       │   │   │   │   │   └── socks.cpython-313.pyc
+│   │       │   │   │   │   ├── _securetransport
+│   │       │   │   │   │   │   ├── __pycache__
+│   │       │   │   │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   │   │   ├── bindings.cpython-313.pyc
+│   │       │   │   │   │   │   │   └── low_level.cpython-313.pyc
+│   │       │   │   │   │   │   ├── __init__.py
+│   │       │   │   │   │   │   ├── bindings.py
+│   │       │   │   │   │   │   └── low_level.py
+│   │       │   │   │   │   ├── __init__.py
+│   │       │   │   │   │   ├── _appengine_environ.py
+│   │       │   │   │   │   ├── appengine.py
+│   │       │   │   │   │   ├── ntlmpool.py
+│   │       │   │   │   │   ├── pyopenssl.py
+│   │       │   │   │   │   ├── securetransport.py
+│   │       │   │   │   │   └── socks.py
+│   │       │   │   │   ├── packages
+│   │       │   │   │   │   ├── __pycache__
+│   │       │   │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   │   └── six.cpython-313.pyc
+│   │       │   │   │   │   ├── backports
+│   │       │   │   │   │   │   ├── __pycache__
+│   │       │   │   │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   │   │   ├── makefile.cpython-313.pyc
+│   │       │   │   │   │   │   │   └── weakref_finalize.cpython-313.pyc
+│   │       │   │   │   │   │   ├── __init__.py
+│   │       │   │   │   │   │   ├── makefile.py
+│   │       │   │   │   │   │   └── weakref_finalize.py
+│   │       │   │   │   │   ├── __init__.py
+│   │       │   │   │   │   └── six.py
+│   │       │   │   │   ├── util
+│   │       │   │   │   │   ├── __pycache__
+│   │       │   │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   │   ├── connection.cpython-313.pyc
+│   │       │   │   │   │   │   ├── proxy.cpython-313.pyc
+│   │       │   │   │   │   │   ├── queue.cpython-313.pyc
+│   │       │   │   │   │   │   ├── request.cpython-313.pyc
+│   │       │   │   │   │   │   ├── response.cpython-313.pyc
+│   │       │   │   │   │   │   ├── retry.cpython-313.pyc
+│   │       │   │   │   │   │   ├── ssl_.cpython-313.pyc
+│   │       │   │   │   │   │   ├── ssl_match_hostname.cpython-313.pyc
+│   │       │   │   │   │   │   ├── ssltransport.cpython-313.pyc
+│   │       │   │   │   │   │   ├── timeout.cpython-313.pyc
+│   │       │   │   │   │   │   ├── url.cpython-313.pyc
+│   │       │   │   │   │   │   └── wait.cpython-313.pyc
+│   │       │   │   │   │   ├── __init__.py
+│   │       │   │   │   │   ├── connection.py
+│   │       │   │   │   │   ├── proxy.py
+│   │       │   │   │   │   ├── queue.py
+│   │       │   │   │   │   ├── request.py
+│   │       │   │   │   │   ├── response.py
+│   │       │   │   │   │   ├── retry.py
+│   │       │   │   │   │   ├── ssl_.py
+│   │       │   │   │   │   ├── ssl_match_hostname.py
+│   │       │   │   │   │   ├── ssltransport.py
+│   │       │   │   │   │   ├── timeout.py
+│   │       │   │   │   │   ├── url.py
+│   │       │   │   │   │   └── wait.py
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── _collections.py
+│   │       │   │   │   ├── _version.py
+│   │       │   │   │   ├── connection.py
+│   │       │   │   │   ├── connectionpool.py
+│   │       │   │   │   ├── exceptions.py
+│   │       │   │   │   ├── fields.py
+│   │       │   │   │   ├── filepost.py
+│   │       │   │   │   ├── poolmanager.py
+│   │       │   │   │   ├── request.py
+│   │       │   │   │   └── response.py
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── typing_extensions.py
+│   │       │   │   └── vendor.txt
+│   │       │   ├── __init__.py
+│   │       │   ├── __main__.py
+│   │       │   ├── __pip-runner__.py
+│   │       │   └── py.typed
+│   │       ├── pip-24.2.dist-info
+│   │       │   ├── AUTHORS.txt
+│   │       │   ├── entry_points.txt
+│   │       │   ├── INSTALLER
+│   │       │   ├── LICENSE.txt
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   ├── REQUESTED
+│   │       │   ├── top_level.txt
+│   │       │   └── WHEEL
+│   │       ├── pluggy
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── _caller.cpython-313.pyc
+│   │       │   │   ├── _callers.cpython-313.pyc
+│   │       │   │   ├── _compat.cpython-313.pyc
+│   │       │   │   ├── _config.cpython-313.pyc
+│   │       │   │   ├── _decorators.cpython-313.pyc
+│   │       │   │   ├── _execution.cpython-313.pyc
+│   │       │   │   ├── _hooks.cpython-313.pyc
+│   │       │   │   ├── _impl.cpython-313.pyc
+│   │       │   │   ├── _manager.cpython-313.pyc
+│   │       │   │   ├── _result.cpython-313.pyc
+│   │       │   │   ├── _tracing.cpython-313.pyc
+│   │       │   │   └── _warnings.cpython-313.pyc
+│   │       │   ├── __init__.py
+│   │       │   ├── _caller.py
+│   │       │   ├── _callers.py
+│   │       │   ├── _compat.py
+│   │       │   ├── _config.py
+│   │       │   ├── _decorators.py
+│   │       │   ├── _execution.py
+│   │       │   ├── _hooks.py
+│   │       │   ├── _impl.py
+│   │       │   ├── _manager.py
+│   │       │   ├── _result.py
+│   │       │   ├── _tracing.py
+│   │       │   ├── _warnings.py
+│   │       │   └── py.typed
+│   │       ├── pluggy-1.7.0.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   ├── top_level.txt
+│   │       │   └── WHEEL
+│   │       ├── prometheus_client
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── asgi.cpython-313.pyc
+│   │       │   │   ├── context_managers.cpython-313.pyc
+│   │       │   │   ├── core.cpython-313.pyc
+│   │       │   │   ├── decorator.cpython-313.pyc
+│   │       │   │   ├── exposition.cpython-313.pyc
+│   │       │   │   ├── gc_collector.cpython-313.pyc
+│   │       │   │   ├── metrics_core.cpython-313.pyc
+│   │       │   │   ├── metrics.cpython-313.pyc
+│   │       │   │   ├── mmap_dict.cpython-313.pyc
+│   │       │   │   ├── multiprocess.cpython-313.pyc
+│   │       │   │   ├── parser.cpython-313.pyc
+│   │       │   │   ├── platform_collector.cpython-313.pyc
+│   │       │   │   ├── process_collector.cpython-313.pyc
+│   │       │   │   ├── registry.cpython-313.pyc
+│   │       │   │   ├── samples.cpython-313.pyc
+│   │       │   │   ├── utils.cpython-313.pyc
+│   │       │   │   ├── validation.cpython-313.pyc
+│   │       │   │   └── values.cpython-313.pyc
+│   │       │   ├── aiohttp
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   └── exposition.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   └── exposition.py
+│   │       │   ├── bridge
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   └── graphite.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   └── graphite.py
+│   │       │   ├── django
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   └── exposition.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   └── exposition.py
+│   │       │   ├── openmetrics
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── exposition.cpython-313.pyc
+│   │       │   │   │   └── parser.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── exposition.py
+│   │       │   │   └── parser.py
+│   │       │   ├── twisted
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   └── _exposition.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   └── _exposition.py
+│   │       │   ├── __init__.py
+│   │       │   ├── asgi.py
+│   │       │   ├── context_managers.py
+│   │       │   ├── core.py
+│   │       │   ├── decorator.py
+│   │       │   ├── exposition.py
+│   │       │   ├── gc_collector.py
+│   │       │   ├── metrics_core.py
+│   │       │   ├── metrics.py
+│   │       │   ├── mmap_dict.py
+│   │       │   ├── multiprocess.py
+│   │       │   ├── parser.py
+│   │       │   ├── platform_collector.py
+│   │       │   ├── process_collector.py
+│   │       │   ├── py.typed
+│   │       │   ├── registry.py
+│   │       │   ├── samples.py
+│   │       │   ├── utils.py
+│   │       │   ├── validation.py
+│   │       │   └── values.py
+│   │       ├── prometheus_client-0.26.0.dist-info
+│   │       │   ├── licenses
+│   │       │   │   ├── LICENSE
+│   │       │   │   └── NOTICE
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   ├── REQUESTED
+│   │       │   ├── top_level.txt
+│   │       │   └── WHEEL
+│   │       ├── pydantic
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── _migration.cpython-313.pyc
+│   │       │   │   ├── alias_generators.cpython-313.pyc
+│   │       │   │   ├── aliases.cpython-313.pyc
+│   │       │   │   ├── annotated_handlers.cpython-313.pyc
+│   │       │   │   ├── class_validators.cpython-313.pyc
+│   │       │   │   ├── color.cpython-313.pyc
+│   │       │   │   ├── config.cpython-313.pyc
+│   │       │   │   ├── dataclasses.cpython-313.pyc
+│   │       │   │   ├── datetime_parse.cpython-313.pyc
+│   │       │   │   ├── decorator.cpython-313.pyc
+│   │       │   │   ├── env_settings.cpython-313.pyc
+│   │       │   │   ├── error_wrappers.cpython-313.pyc
+│   │       │   │   ├── errors.cpython-313.pyc
+│   │       │   │   ├── fields.cpython-313.pyc
+│   │       │   │   ├── functional_serializers.cpython-313.pyc
+│   │       │   │   ├── functional_validators.cpython-313.pyc
+│   │       │   │   ├── generics.cpython-313.pyc
+│   │       │   │   ├── json_schema.cpython-313.pyc
+│   │       │   │   ├── json.cpython-313.pyc
+│   │       │   │   ├── main.cpython-313.pyc
+│   │       │   │   ├── mypy.cpython-313.pyc
+│   │       │   │   ├── networks.cpython-313.pyc
+│   │       │   │   ├── parse.cpython-313.pyc
+│   │       │   │   ├── root_model.cpython-313.pyc
+│   │       │   │   ├── schema.cpython-313.pyc
+│   │       │   │   ├── tools.cpython-313.pyc
+│   │       │   │   ├── type_adapter.cpython-313.pyc
+│   │       │   │   ├── types.cpython-313.pyc
+│   │       │   │   ├── typing.cpython-313.pyc
+│   │       │   │   ├── utils.cpython-313.pyc
+│   │       │   │   ├── validate_call_decorator.cpython-313.pyc
+│   │       │   │   ├── validators.cpython-313.pyc
+│   │       │   │   ├── version.cpython-313.pyc
+│   │       │   │   └── warnings.cpython-313.pyc
+│   │       │   ├── _internal
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── _config.cpython-313.pyc
+│   │       │   │   │   ├── _contextlib.cpython-313.pyc
+│   │       │   │   │   ├── _core_metadata.cpython-313.pyc
+│   │       │   │   │   ├── _core_utils.cpython-313.pyc
+│   │       │   │   │   ├── _dataclasses.cpython-313.pyc
+│   │       │   │   │   ├── _decorators_v1.cpython-313.pyc
+│   │       │   │   │   ├── _decorators.cpython-313.pyc
+│   │       │   │   │   ├── _discriminated_union.cpython-313.pyc
+│   │       │   │   │   ├── _docs_extraction.cpython-313.pyc
+│   │       │   │   │   ├── _fields.cpython-313.pyc
+│   │       │   │   │   ├── _forward_ref.cpython-313.pyc
+│   │       │   │   │   ├── _generate_schema.cpython-313.pyc
+│   │       │   │   │   ├── _generics.cpython-313.pyc
+│   │       │   │   │   ├── _git.cpython-313.pyc
+│   │       │   │   │   ├── _import_utils.cpython-313.pyc
+│   │       │   │   │   ├── _known_annotated_metadata.cpython-313.pyc
+│   │       │   │   │   ├── _mock_val_ser.cpython-313.pyc
+│   │       │   │   │   ├── _model_construction.cpython-313.pyc
+│   │       │   │   │   ├── _namespace_utils.cpython-313.pyc
+│   │       │   │   │   ├── _repr.cpython-313.pyc
+│   │       │   │   │   ├── _schema_gather.cpython-313.pyc
+│   │       │   │   │   ├── _schema_generation_shared.cpython-313.pyc
+│   │       │   │   │   ├── _serializers.cpython-313.pyc
+│   │       │   │   │   ├── _signature.cpython-313.pyc
+│   │       │   │   │   ├── _type_refs.cpython-313.pyc
+│   │       │   │   │   ├── _typing_extra.cpython-313.pyc
+│   │       │   │   │   ├── _utils.cpython-313.pyc
+│   │       │   │   │   ├── _validate_call.cpython-313.pyc
+│   │       │   │   │   └── _validators.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── _config.py
+│   │       │   │   ├── _contextlib.py
+│   │       │   │   ├── _core_metadata.py
+│   │       │   │   ├── _core_utils.py
+│   │       │   │   ├── _dataclasses.py
+│   │       │   │   ├── _decorators_v1.py
+│   │       │   │   ├── _decorators.py
+│   │       │   │   ├── _discriminated_union.py
+│   │       │   │   ├── _docs_extraction.py
+│   │       │   │   ├── _fields.py
+│   │       │   │   ├── _forward_ref.py
+│   │       │   │   ├── _generate_schema.py
+│   │       │   │   ├── _generics.py
+│   │       │   │   ├── _git.py
+│   │       │   │   ├── _import_utils.py
+│   │       │   │   ├── _known_annotated_metadata.py
+│   │       │   │   ├── _mock_val_ser.py
+│   │       │   │   ├── _model_construction.py
+│   │       │   │   ├── _namespace_utils.py
+│   │       │   │   ├── _repr.py
+│   │       │   │   ├── _schema_gather.py
+│   │       │   │   ├── _schema_generation_shared.py
+│   │       │   │   ├── _serializers.py
+│   │       │   │   ├── _signature.py
+│   │       │   │   ├── _type_refs.py
+│   │       │   │   ├── _typing_extra.py
+│   │       │   │   ├── _utils.py
+│   │       │   │   ├── _validate_call.py
+│   │       │   │   └── _validators.py
+│   │       │   ├── deprecated
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── class_validators.cpython-313.pyc
+│   │       │   │   │   ├── config.cpython-313.pyc
+│   │       │   │   │   ├── copy_internals.cpython-313.pyc
+│   │       │   │   │   ├── decorator.cpython-313.pyc
+│   │       │   │   │   ├── json.cpython-313.pyc
+│   │       │   │   │   ├── parse.cpython-313.pyc
+│   │       │   │   │   └── tools.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── class_validators.py
+│   │       │   │   ├── config.py
+│   │       │   │   ├── copy_internals.py
+│   │       │   │   ├── decorator.py
+│   │       │   │   ├── json.py
+│   │       │   │   ├── parse.py
+│   │       │   │   └── tools.py
+│   │       │   ├── experimental
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── arguments_schema.cpython-313.pyc
+│   │       │   │   │   ├── missing_sentinel.cpython-313.pyc
+│   │       │   │   │   └── pipeline.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── arguments_schema.py
+│   │       │   │   ├── missing_sentinel.py
+│   │       │   │   └── pipeline.py
+│   │       │   ├── plugin
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── _loader.cpython-313.pyc
+│   │       │   │   │   └── _schema_validator.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── _loader.py
+│   │       │   │   └── _schema_validator.py
+│   │       │   ├── v1
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── _hypothesis_plugin.cpython-313.pyc
+│   │       │   │   │   ├── annotated_types.cpython-313.pyc
+│   │       │   │   │   ├── class_validators.cpython-313.pyc
+│   │       │   │   │   ├── color.cpython-313.pyc
+│   │       │   │   │   ├── config.cpython-313.pyc
+│   │       │   │   │   ├── dataclasses.cpython-313.pyc
+│   │       │   │   │   ├── datetime_parse.cpython-313.pyc
+│   │       │   │   │   ├── decorator.cpython-313.pyc
+│   │       │   │   │   ├── env_settings.cpython-313.pyc
+│   │       │   │   │   ├── error_wrappers.cpython-313.pyc
+│   │       │   │   │   ├── errors.cpython-313.pyc
+│   │       │   │   │   ├── fields.cpython-313.pyc
+│   │       │   │   │   ├── generics.cpython-313.pyc
+│   │       │   │   │   ├── json.cpython-313.pyc
+│   │       │   │   │   ├── main.cpython-313.pyc
+│   │       │   │   │   ├── mypy.cpython-313.pyc
+│   │       │   │   │   ├── networks.cpython-313.pyc
+│   │       │   │   │   ├── parse.cpython-313.pyc
+│   │       │   │   │   ├── schema.cpython-313.pyc
+│   │       │   │   │   ├── tools.cpython-313.pyc
+│   │       │   │   │   ├── types.cpython-313.pyc
+│   │       │   │   │   ├── typing.cpython-313.pyc
+│   │       │   │   │   ├── utils.cpython-313.pyc
+│   │       │   │   │   ├── validators.cpython-313.pyc
+│   │       │   │   │   └── version.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── _hypothesis_plugin.py
+│   │       │   │   ├── annotated_types.py
+│   │       │   │   ├── class_validators.py
+│   │       │   │   ├── color.py
+│   │       │   │   ├── config.py
+│   │       │   │   ├── dataclasses.py
+│   │       │   │   ├── datetime_parse.py
+│   │       │   │   ├── decorator.py
+│   │       │   │   ├── env_settings.py
+│   │       │   │   ├── error_wrappers.py
+│   │       │   │   ├── errors.py
+│   │       │   │   ├── fields.py
+│   │       │   │   ├── generics.py
+│   │       │   │   ├── json.py
+│   │       │   │   ├── main.py
+│   │       │   │   ├── mypy.py
+│   │       │   │   ├── networks.py
+│   │       │   │   ├── parse.py
+│   │       │   │   ├── py.typed
+│   │       │   │   ├── schema.py
+│   │       │   │   ├── tools.py
+│   │       │   │   ├── types.py
+│   │       │   │   ├── typing.py
+│   │       │   │   ├── utils.py
+│   │       │   │   ├── validators.py
+│   │       │   │   └── version.py
+│   │       │   ├── __init__.py
+│   │       │   ├── _migration.py
+│   │       │   ├── alias_generators.py
+│   │       │   ├── aliases.py
+│   │       │   ├── annotated_handlers.py
+│   │       │   ├── class_validators.py
+│   │       │   ├── color.py
+│   │       │   ├── config.py
+│   │       │   ├── dataclasses.py
+│   │       │   ├── datetime_parse.py
+│   │       │   ├── decorator.py
+│   │       │   ├── env_settings.py
+│   │       │   ├── error_wrappers.py
+│   │       │   ├── errors.py
+│   │       │   ├── fields.py
+│   │       │   ├── functional_serializers.py
+│   │       │   ├── functional_validators.py
+│   │       │   ├── generics.py
+│   │       │   ├── json_schema.py
+│   │       │   ├── json.py
+│   │       │   ├── main.py
+│   │       │   ├── mypy.py
+│   │       │   ├── networks.py
+│   │       │   ├── parse.py
+│   │       │   ├── py.typed
+│   │       │   ├── root_model.py
+│   │       │   ├── schema.py
+│   │       │   ├── tools.py
+│   │       │   ├── type_adapter.py
+│   │       │   ├── types.py
+│   │       │   ├── typing.py
+│   │       │   ├── utils.py
+│   │       │   ├── validate_call_decorator.py
+│   │       │   ├── validators.py
+│   │       │   ├── version.py
+│   │       │   └── warnings.py
+│   │       ├── pydantic_core
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   └── core_schema.cpython-313.pyc
+│   │       │   ├── _pydantic_core
+│   │       │   │   ├── __init__.pyi
+│   │       │   │   └── _schema_gather.pyi
+│   │       │   ├── __init__.py
+│   │       │   ├── _pydantic_core.cp313-win_amd64.pyd
+│   │       │   ├── core_schema.py
+│   │       │   └── py.typed
+│   │       ├── pydantic_core-2.50.5.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE
+│   │       │   ├── sboms
+│   │       │   │   └── pydantic-core.cyclonedx.json
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   └── WHEEL
+│   │       ├── pydantic-2.14.4.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   └── WHEEL
+│   │       ├── pygments
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── __main__.cpython-313.pyc
+│   │       │   │   ├── cmdline.cpython-313.pyc
+│   │       │   │   ├── console.cpython-313.pyc
+│   │       │   │   ├── filter.cpython-313.pyc
+│   │       │   │   ├── formatter.cpython-313.pyc
+│   │       │   │   ├── lexer.cpython-313.pyc
+│   │       │   │   ├── modeline.cpython-313.pyc
+│   │       │   │   ├── plugin.cpython-313.pyc
+│   │       │   │   ├── regexopt.cpython-313.pyc
+│   │       │   │   ├── scanner.cpython-313.pyc
+│   │       │   │   ├── sphinxext.cpython-313.pyc
+│   │       │   │   ├── style.cpython-313.pyc
+│   │       │   │   ├── token.cpython-313.pyc
+│   │       │   │   ├── unistring.cpython-313.pyc
+│   │       │   │   └── util.cpython-313.pyc
+│   │       │   ├── filters
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   └── __init__.cpython-313.pyc
+│   │       │   │   └── __init__.py
+│   │       │   ├── formatters
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── _mapping.cpython-313.pyc
+│   │       │   │   │   ├── bbcode.cpython-313.pyc
+│   │       │   │   │   ├── groff.cpython-313.pyc
+│   │       │   │   │   ├── html.cpython-313.pyc
+│   │       │   │   │   ├── img.cpython-313.pyc
+│   │       │   │   │   ├── irc.cpython-313.pyc
+│   │       │   │   │   ├── latex.cpython-313.pyc
+│   │       │   │   │   ├── other.cpython-313.pyc
+│   │       │   │   │   ├── pangomarkup.cpython-313.pyc
+│   │       │   │   │   ├── rtf.cpython-313.pyc
+│   │       │   │   │   ├── svg.cpython-313.pyc
+│   │       │   │   │   ├── terminal.cpython-313.pyc
+│   │       │   │   │   └── terminal256.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── _mapping.py
+│   │       │   │   ├── bbcode.py
+│   │       │   │   ├── groff.py
+│   │       │   │   ├── html.py
+│   │       │   │   ├── img.py
+│   │       │   │   ├── irc.py
+│   │       │   │   ├── latex.py
+│   │       │   │   ├── other.py
+│   │       │   │   ├── pangomarkup.py
+│   │       │   │   ├── rtf.py
+│   │       │   │   ├── svg.py
+│   │       │   │   ├── terminal.py
+│   │       │   │   └── terminal256.py
+│   │       │   ├── lexers
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── _ada_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _asy_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _cl_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _cocoa_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _csound_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _css_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _googlesql_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _julia_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _lasso_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _lilypond_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _lua_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _luau_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _mapping.cpython-313.pyc
+│   │       │   │   │   ├── _mql_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _mysql_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _openedge_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _php_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _postgres_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _qlik_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _scheme_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _scilab_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _sourcemod_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _sql_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _stan_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _stata_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _tsql_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _usd_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _vbscript_builtins.cpython-313.pyc
+│   │       │   │   │   ├── _vim_builtins.cpython-313.pyc
+│   │       │   │   │   ├── actionscript.cpython-313.pyc
+│   │       │   │   │   ├── ada.cpython-313.pyc
+│   │       │   │   │   ├── agile.cpython-313.pyc
+│   │       │   │   │   ├── algebra.cpython-313.pyc
+│   │       │   │   │   ├── ambient.cpython-313.pyc
+│   │       │   │   │   ├── amdgpu.cpython-313.pyc
+│   │       │   │   │   ├── ampl.cpython-313.pyc
+│   │       │   │   │   ├── apdlexer.cpython-313.pyc
+│   │       │   │   │   ├── apl.cpython-313.pyc
+│   │       │   │   │   ├── archetype.cpython-313.pyc
+│   │       │   │   │   ├── arrow.cpython-313.pyc
+│   │       │   │   │   ├── arturo.cpython-313.pyc
+│   │       │   │   │   ├── asc.cpython-313.pyc
+│   │       │   │   │   ├── asm.cpython-313.pyc
+│   │       │   │   │   ├── asn1.cpython-313.pyc
+│   │       │   │   │   ├── automation.cpython-313.pyc
+│   │       │   │   │   ├── bare.cpython-313.pyc
+│   │       │   │   │   ├── basic.cpython-313.pyc
+│   │       │   │   │   ├── bdd.cpython-313.pyc
+│   │       │   │   │   ├── berry.cpython-313.pyc
+│   │       │   │   │   ├── bibtex.cpython-313.pyc
+│   │       │   │   │   ├── bitbake.cpython-313.pyc
+│   │       │   │   │   ├── blueprint.cpython-313.pyc
+│   │       │   │   │   ├── boa.cpython-313.pyc
+│   │       │   │   │   ├── bqn.cpython-313.pyc
+│   │       │   │   │   ├── business.cpython-313.pyc
+│   │       │   │   │   ├── c_cpp.cpython-313.pyc
+│   │       │   │   │   ├── c_like.cpython-313.pyc
+│   │       │   │   │   ├── capnproto.cpython-313.pyc
+│   │       │   │   │   ├── carbon.cpython-313.pyc
+│   │       │   │   │   ├── cddl.cpython-313.pyc
+│   │       │   │   │   ├── cel.cpython-313.pyc
+│   │       │   │   │   ├── chapel.cpython-313.pyc
+│   │       │   │   │   ├── clean.cpython-313.pyc
+│   │       │   │   │   ├── codeql.cpython-313.pyc
+│   │       │   │   │   ├── comal.cpython-313.pyc
+│   │       │   │   │   ├── compiled.cpython-313.pyc
+│   │       │   │   │   ├── configs.cpython-313.pyc
+│   │       │   │   │   ├── console.cpython-313.pyc
+│   │       │   │   │   ├── cplint.cpython-313.pyc
+│   │       │   │   │   ├── crystal.cpython-313.pyc
+│   │       │   │   │   ├── csound.cpython-313.pyc
+│   │       │   │   │   ├── css.cpython-313.pyc
+│   │       │   │   │   ├── d.cpython-313.pyc
+│   │       │   │   │   ├── dalvik.cpython-313.pyc
+│   │       │   │   │   ├── data.cpython-313.pyc
+│   │       │   │   │   ├── dax.cpython-313.pyc
+│   │       │   │   │   ├── devicetree.cpython-313.pyc
+│   │       │   │   │   ├── diff.cpython-313.pyc
+│   │       │   │   │   ├── dns.cpython-313.pyc
+│   │       │   │   │   ├── dotnet.cpython-313.pyc
+│   │       │   │   │   ├── dsls.cpython-313.pyc
+│   │       │   │   │   ├── dylan.cpython-313.pyc
+│   │       │   │   │   ├── ecl.cpython-313.pyc
+│   │       │   │   │   ├── eiffel.cpython-313.pyc
+│   │       │   │   │   ├── elm.cpython-313.pyc
+│   │       │   │   │   ├── elpi.cpython-313.pyc
+│   │       │   │   │   ├── email.cpython-313.pyc
+│   │       │   │   │   ├── erlang.cpython-313.pyc
+│   │       │   │   │   ├── esoteric.cpython-313.pyc
+│   │       │   │   │   ├── ezhil.cpython-313.pyc
+│   │       │   │   │   ├── factor.cpython-313.pyc
+│   │       │   │   │   ├── fantom.cpython-313.pyc
+│   │       │   │   │   ├── felix.cpython-313.pyc
+│   │       │   │   │   ├── fift.cpython-313.pyc
+│   │       │   │   │   ├── floscript.cpython-313.pyc
+│   │       │   │   │   ├── forth.cpython-313.pyc
+│   │       │   │   │   ├── fortran.cpython-313.pyc
+│   │       │   │   │   ├── foxpro.cpython-313.pyc
+│   │       │   │   │   ├── freefem.cpython-313.pyc
+│   │       │   │   │   ├── func.cpython-313.pyc
+│   │       │   │   │   ├── functional.cpython-313.pyc
+│   │       │   │   │   ├── futhark.cpython-313.pyc
+│   │       │   │   │   ├── gcodelexer.cpython-313.pyc
+│   │       │   │   │   ├── gdscript.cpython-313.pyc
+│   │       │   │   │   ├── gleam.cpython-313.pyc
+│   │       │   │   │   ├── go.cpython-313.pyc
+│   │       │   │   │   ├── grammar_notation.cpython-313.pyc
+│   │       │   │   │   ├── graph.cpython-313.pyc
+│   │       │   │   │   ├── graphics.cpython-313.pyc
+│   │       │   │   │   ├── graphql.cpython-313.pyc
+│   │       │   │   │   ├── graphviz.cpython-313.pyc
+│   │       │   │   │   ├── gsql.cpython-313.pyc
+│   │       │   │   │   ├── hare.cpython-313.pyc
+│   │       │   │   │   ├── haskell.cpython-313.pyc
+│   │       │   │   │   ├── haxe.cpython-313.pyc
+│   │       │   │   │   ├── hdl.cpython-313.pyc
+│   │       │   │   │   ├── hexdump.cpython-313.pyc
+│   │       │   │   │   ├── html.cpython-313.pyc
+│   │       │   │   │   ├── idl.cpython-313.pyc
+│   │       │   │   │   ├── igor.cpython-313.pyc
+│   │       │   │   │   ├── inferno.cpython-313.pyc
+│   │       │   │   │   ├── installers.cpython-313.pyc
+│   │       │   │   │   ├── int_fiction.cpython-313.pyc
+│   │       │   │   │   ├── iolang.cpython-313.pyc
+│   │       │   │   │   ├── j.cpython-313.pyc
+│   │       │   │   │   ├── javascript.cpython-313.pyc
+│   │       │   │   │   ├── jmespath.cpython-313.pyc
+│   │       │   │   │   ├── jslt.cpython-313.pyc
+│   │       │   │   │   ├── json5.cpython-313.pyc
+│   │       │   │   │   ├── jsonnet.cpython-313.pyc
+│   │       │   │   │   ├── jsx.cpython-313.pyc
+│   │       │   │   │   ├── julia.cpython-313.pyc
+│   │       │   │   │   ├── jvm.cpython-313.pyc
+│   │       │   │   │   ├── kuin.cpython-313.pyc
+│   │       │   │   │   ├── kusto.cpython-313.pyc
+│   │       │   │   │   ├── ldap.cpython-313.pyc
+│   │       │   │   │   ├── lean.cpython-313.pyc
+│   │       │   │   │   ├── lilypond.cpython-313.pyc
+│   │       │   │   │   ├── lisp.cpython-313.pyc
+│   │       │   │   │   ├── macaulay2.cpython-313.pyc
+│   │       │   │   │   ├── make.cpython-313.pyc
+│   │       │   │   │   ├── maple.cpython-313.pyc
+│   │       │   │   │   ├── markup.cpython-313.pyc
+│   │       │   │   │   ├── math.cpython-313.pyc
+│   │       │   │   │   ├── matlab.cpython-313.pyc
+│   │       │   │   │   ├── maxima.cpython-313.pyc
+│   │       │   │   │   ├── meson.cpython-313.pyc
+│   │       │   │   │   ├── mime.cpython-313.pyc
+│   │       │   │   │   ├── minecraft.cpython-313.pyc
+│   │       │   │   │   ├── mips.cpython-313.pyc
+│   │       │   │   │   ├── ml.cpython-313.pyc
+│   │       │   │   │   ├── modeling.cpython-313.pyc
+│   │       │   │   │   ├── modula2.cpython-313.pyc
+│   │       │   │   │   ├── mojo.cpython-313.pyc
+│   │       │   │   │   ├── monte.cpython-313.pyc
+│   │       │   │   │   ├── mosel.cpython-313.pyc
+│   │       │   │   │   ├── ncl.cpython-313.pyc
+│   │       │   │   │   ├── nimrod.cpython-313.pyc
+│   │       │   │   │   ├── nit.cpython-313.pyc
+│   │       │   │   │   ├── nix.cpython-313.pyc
+│   │       │   │   │   ├── numbair.cpython-313.pyc
+│   │       │   │   │   ├── oberon.cpython-313.pyc
+│   │       │   │   │   ├── objective.cpython-313.pyc
+│   │       │   │   │   ├── ooc.cpython-313.pyc
+│   │       │   │   │   ├── openscad.cpython-313.pyc
+│   │       │   │   │   ├── other.cpython-313.pyc
+│   │       │   │   │   ├── parasail.cpython-313.pyc
+│   │       │   │   │   ├── parsers.cpython-313.pyc
+│   │       │   │   │   ├── pascal.cpython-313.pyc
+│   │       │   │   │   ├── pawn.cpython-313.pyc
+│   │       │   │   │   ├── pddl.cpython-313.pyc
+│   │       │   │   │   ├── perl.cpython-313.pyc
+│   │       │   │   │   ├── phix.cpython-313.pyc
+│   │       │   │   │   ├── php.cpython-313.pyc
+│   │       │   │   │   ├── pointless.cpython-313.pyc
+│   │       │   │   │   ├── pony.cpython-313.pyc
+│   │       │   │   │   ├── praat.cpython-313.pyc
+│   │       │   │   │   ├── procfile.cpython-313.pyc
+│   │       │   │   │   ├── prolog.cpython-313.pyc
+│   │       │   │   │   ├── promql.cpython-313.pyc
+│   │       │   │   │   ├── prql.cpython-313.pyc
+│   │       │   │   │   ├── ptx.cpython-313.pyc
+│   │       │   │   │   ├── purescript.cpython-313.pyc
+│   │       │   │   │   ├── python.cpython-313.pyc
+│   │       │   │   │   ├── q.cpython-313.pyc
+│   │       │   │   │   ├── qlik.cpython-313.pyc
+│   │       │   │   │   ├── qvt.cpython-313.pyc
+│   │       │   │   │   ├── r.cpython-313.pyc
+│   │       │   │   │   ├── rdf.cpython-313.pyc
+│   │       │   │   │   ├── rebol.cpython-313.pyc
+│   │       │   │   │   ├── rego.cpython-313.pyc
+│   │       │   │   │   ├── rell.cpython-313.pyc
+│   │       │   │   │   ├── resource.cpython-313.pyc
+│   │       │   │   │   ├── ride.cpython-313.pyc
+│   │       │   │   │   ├── rita.cpython-313.pyc
+│   │       │   │   │   ├── rnc.cpython-313.pyc
+│   │       │   │   │   ├── roboconf.cpython-313.pyc
+│   │       │   │   │   ├── robotframework.cpython-313.pyc
+│   │       │   │   │   ├── ruby.cpython-313.pyc
+│   │       │   │   │   ├── rust.cpython-313.pyc
+│   │       │   │   │   ├── sas.cpython-313.pyc
+│   │       │   │   │   ├── savi.cpython-313.pyc
+│   │       │   │   │   ├── scdoc.cpython-313.pyc
+│   │       │   │   │   ├── scripting.cpython-313.pyc
+│   │       │   │   │   ├── sgf.cpython-313.pyc
+│   │       │   │   │   ├── shell.cpython-313.pyc
+│   │       │   │   │   ├── sieve.cpython-313.pyc
+│   │       │   │   │   ├── slash.cpython-313.pyc
+│   │       │   │   │   ├── smalltalk.cpython-313.pyc
+│   │       │   │   │   ├── smithy.cpython-313.pyc
+│   │       │   │   │   ├── smv.cpython-313.pyc
+│   │       │   │   │   ├── snobol.cpython-313.pyc
+│   │       │   │   │   ├── solidity.cpython-313.pyc
+│   │       │   │   │   ├── soong.cpython-313.pyc
+│   │       │   │   │   ├── sophia.cpython-313.pyc
+│   │       │   │   │   ├── special.cpython-313.pyc
+│   │       │   │   │   ├── spice.cpython-313.pyc
+│   │       │   │   │   ├── sql.cpython-313.pyc
+│   │       │   │   │   ├── srcinfo.cpython-313.pyc
+│   │       │   │   │   ├── stata.cpython-313.pyc
+│   │       │   │   │   ├── supercollider.cpython-313.pyc
+│   │       │   │   │   ├── tablegen.cpython-313.pyc
+│   │       │   │   │   ├── tact.cpython-313.pyc
+│   │       │   │   │   ├── tal.cpython-313.pyc
+│   │       │   │   │   ├── tcl.cpython-313.pyc
+│   │       │   │   │   ├── teal.cpython-313.pyc
+│   │       │   │   │   ├── templates.cpython-313.pyc
+│   │       │   │   │   ├── teraterm.cpython-313.pyc
+│   │       │   │   │   ├── testing.cpython-313.pyc
+│   │       │   │   │   ├── text.cpython-313.pyc
+│   │       │   │   │   ├── textedit.cpython-313.pyc
+│   │       │   │   │   ├── textfmts.cpython-313.pyc
+│   │       │   │   │   ├── theorem.cpython-313.pyc
+│   │       │   │   │   ├── thingsdb.cpython-313.pyc
+│   │       │   │   │   ├── tlb.cpython-313.pyc
+│   │       │   │   │   ├── tls.cpython-313.pyc
+│   │       │   │   │   ├── tnt.cpython-313.pyc
+│   │       │   │   │   ├── trafficscript.cpython-313.pyc
+│   │       │   │   │   ├── typoscript.cpython-313.pyc
+│   │       │   │   │   ├── typst.cpython-313.pyc
+│   │       │   │   │   ├── ul4.cpython-313.pyc
+│   │       │   │   │   ├── unicon.cpython-313.pyc
+│   │       │   │   │   ├── urbi.cpython-313.pyc
+│   │       │   │   │   ├── usd.cpython-313.pyc
+│   │       │   │   │   ├── varnish.cpython-313.pyc
+│   │       │   │   │   ├── verification.cpython-313.pyc
+│   │       │   │   │   ├── verifpal.cpython-313.pyc
+│   │       │   │   │   ├── vip.cpython-313.pyc
+│   │       │   │   │   ├── vyper.cpython-313.pyc
+│   │       │   │   │   ├── web.cpython-313.pyc
+│   │       │   │   │   ├── webassembly.cpython-313.pyc
+│   │       │   │   │   ├── webidl.cpython-313.pyc
+│   │       │   │   │   ├── webmisc.cpython-313.pyc
+│   │       │   │   │   ├── wgsl.cpython-313.pyc
+│   │       │   │   │   ├── whiley.cpython-313.pyc
+│   │       │   │   │   ├── wowtoc.cpython-313.pyc
+│   │       │   │   │   ├── wren.cpython-313.pyc
+│   │       │   │   │   ├── x10.cpython-313.pyc
+│   │       │   │   │   ├── xorg.cpython-313.pyc
+│   │       │   │   │   ├── yang.cpython-313.pyc
+│   │       │   │   │   ├── yara.cpython-313.pyc
+│   │       │   │   │   └── zig.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── _ada_builtins.py
+│   │       │   │   ├── _asy_builtins.py
+│   │       │   │   ├── _cl_builtins.py
+│   │       │   │   ├── _cocoa_builtins.py
+│   │       │   │   ├── _csound_builtins.py
+│   │       │   │   ├── _css_builtins.py
+│   │       │   │   ├── _googlesql_builtins.py
+│   │       │   │   ├── _julia_builtins.py
+│   │       │   │   ├── _lasso_builtins.py
+│   │       │   │   ├── _lilypond_builtins.py
+│   │       │   │   ├── _lua_builtins.py
+│   │       │   │   ├── _luau_builtins.py
+│   │       │   │   ├── _mapping.py
+│   │       │   │   ├── _mql_builtins.py
+│   │       │   │   ├── _mysql_builtins.py
+│   │       │   │   ├── _openedge_builtins.py
+│   │       │   │   ├── _php_builtins.py
+│   │       │   │   ├── _postgres_builtins.py
+│   │       │   │   ├── _qlik_builtins.py
+│   │       │   │   ├── _scheme_builtins.py
+│   │       │   │   ├── _scilab_builtins.py
+│   │       │   │   ├── _sourcemod_builtins.py
+│   │       │   │   ├── _sql_builtins.py
+│   │       │   │   ├── _stan_builtins.py
+│   │       │   │   ├── _stata_builtins.py
+│   │       │   │   ├── _tsql_builtins.py
+│   │       │   │   ├── _usd_builtins.py
+│   │       │   │   ├── _vbscript_builtins.py
+│   │       │   │   ├── _vim_builtins.py
+│   │       │   │   ├── actionscript.py
+│   │       │   │   ├── ada.py
+│   │       │   │   ├── agile.py
+│   │       │   │   ├── algebra.py
+│   │       │   │   ├── ambient.py
+│   │       │   │   ├── amdgpu.py
+│   │       │   │   ├── ampl.py
+│   │       │   │   ├── apdlexer.py
+│   │       │   │   ├── apl.py
+│   │       │   │   ├── archetype.py
+│   │       │   │   ├── arrow.py
+│   │       │   │   ├── arturo.py
+│   │       │   │   ├── asc.py
+│   │       │   │   ├── asm.py
+│   │       │   │   ├── asn1.py
+│   │       │   │   ├── automation.py
+│   │       │   │   ├── bare.py
+│   │       │   │   ├── basic.py
+│   │       │   │   ├── bdd.py
+│   │       │   │   ├── berry.py
+│   │       │   │   ├── bibtex.py
+│   │       │   │   ├── bitbake.py
+│   │       │   │   ├── blueprint.py
+│   │       │   │   ├── boa.py
+│   │       │   │   ├── bqn.py
+│   │       │   │   ├── business.py
+│   │       │   │   ├── c_cpp.py
+│   │       │   │   ├── c_like.py
+│   │       │   │   ├── capnproto.py
+│   │       │   │   ├── carbon.py
+│   │       │   │   ├── cddl.py
+│   │       │   │   ├── cel.py
+│   │       │   │   ├── chapel.py
+│   │       │   │   ├── clean.py
+│   │       │   │   ├── codeql.py
+│   │       │   │   ├── comal.py
+│   │       │   │   ├── compiled.py
+│   │       │   │   ├── configs.py
+│   │       │   │   ├── console.py
+│   │       │   │   ├── cplint.py
+│   │       │   │   ├── crystal.py
+│   │       │   │   ├── csound.py
+│   │       │   │   ├── css.py
+│   │       │   │   ├── d.py
+│   │       │   │   ├── dalvik.py
+│   │       │   │   ├── data.py
+│   │       │   │   ├── dax.py
+│   │       │   │   ├── devicetree.py
+│   │       │   │   ├── diff.py
+│   │       │   │   ├── dns.py
+│   │       │   │   ├── dotnet.py
+│   │       │   │   ├── dsls.py
+│   │       │   │   ├── dylan.py
+│   │       │   │   ├── ecl.py
+│   │       │   │   ├── eiffel.py
+│   │       │   │   ├── elm.py
+│   │       │   │   ├── elpi.py
+│   │       │   │   ├── email.py
+│   │       │   │   ├── erlang.py
+│   │       │   │   ├── esoteric.py
+│   │       │   │   ├── ezhil.py
+│   │       │   │   ├── factor.py
+│   │       │   │   ├── fantom.py
+│   │       │   │   ├── felix.py
+│   │       │   │   ├── fift.py
+│   │       │   │   ├── floscript.py
+│   │       │   │   ├── forth.py
+│   │       │   │   ├── fortran.py
+│   │       │   │   ├── foxpro.py
+│   │       │   │   ├── freefem.py
+│   │       │   │   ├── func.py
+│   │       │   │   ├── functional.py
+│   │       │   │   ├── futhark.py
+│   │       │   │   ├── gcodelexer.py
+│   │       │   │   ├── gdscript.py
+│   │       │   │   ├── gleam.py
+│   │       │   │   ├── go.py
+│   │       │   │   ├── grammar_notation.py
+│   │       │   │   ├── graph.py
+│   │       │   │   ├── graphics.py
+│   │       │   │   ├── graphql.py
+│   │       │   │   ├── graphviz.py
+│   │       │   │   ├── gsql.py
+│   │       │   │   ├── hare.py
+│   │       │   │   ├── haskell.py
+│   │       │   │   ├── haxe.py
+│   │       │   │   ├── hdl.py
+│   │       │   │   ├── hexdump.py
+│   │       │   │   ├── html.py
+│   │       │   │   ├── idl.py
+│   │       │   │   ├── igor.py
+│   │       │   │   ├── inferno.py
+│   │       │   │   ├── installers.py
+│   │       │   │   ├── int_fiction.py
+│   │       │   │   ├── iolang.py
+│   │       │   │   ├── j.py
+│   │       │   │   ├── javascript.py
+│   │       │   │   ├── jmespath.py
+│   │       │   │   ├── jslt.py
+│   │       │   │   ├── json5.py
+│   │       │   │   ├── jsonnet.py
+│   │       │   │   ├── jsx.py
+│   │       │   │   ├── julia.py
+│   │       │   │   ├── jvm.py
+│   │       │   │   ├── kuin.py
+│   │       │   │   ├── kusto.py
+│   │       │   │   ├── ldap.py
+│   │       │   │   ├── lean.py
+│   │       │   │   ├── lilypond.py
+│   │       │   │   ├── lisp.py
+│   │       │   │   ├── macaulay2.py
+│   │       │   │   ├── make.py
+│   │       │   │   ├── maple.py
+│   │       │   │   ├── markup.py
+│   │       │   │   ├── math.py
+│   │       │   │   ├── matlab.py
+│   │       │   │   ├── maxima.py
+│   │       │   │   ├── meson.py
+│   │       │   │   ├── mime.py
+│   │       │   │   ├── minecraft.py
+│   │       │   │   ├── mips.py
+│   │       │   │   ├── ml.py
+│   │       │   │   ├── modeling.py
+│   │       │   │   ├── modula2.py
+│   │       │   │   ├── mojo.py
+│   │       │   │   ├── monte.py
+│   │       │   │   ├── mosel.py
+│   │       │   │   ├── ncl.py
+│   │       │   │   ├── nimrod.py
+│   │       │   │   ├── nit.py
+│   │       │   │   ├── nix.py
+│   │       │   │   ├── numbair.py
+│   │       │   │   ├── oberon.py
+│   │       │   │   ├── objective.py
+│   │       │   │   ├── ooc.py
+│   │       │   │   ├── openscad.py
+│   │       │   │   ├── other.py
+│   │       │   │   ├── parasail.py
+│   │       │   │   ├── parsers.py
+│   │       │   │   ├── pascal.py
+│   │       │   │   ├── pawn.py
+│   │       │   │   ├── pddl.py
+│   │       │   │   ├── perl.py
+│   │       │   │   ├── phix.py
+│   │       │   │   ├── php.py
+│   │       │   │   ├── pointless.py
+│   │       │   │   ├── pony.py
+│   │       │   │   ├── praat.py
+│   │       │   │   ├── procfile.py
+│   │       │   │   ├── prolog.py
+│   │       │   │   ├── promql.py
+│   │       │   │   ├── prql.py
+│   │       │   │   ├── ptx.py
+│   │       │   │   ├── purescript.py
+│   │       │   │   ├── python.py
+│   │       │   │   ├── q.py
+│   │       │   │   ├── qlik.py
+│   │       │   │   ├── qvt.py
+│   │       │   │   ├── r.py
+│   │       │   │   ├── rdf.py
+│   │       │   │   ├── rebol.py
+│   │       │   │   ├── rego.py
+│   │       │   │   ├── rell.py
+│   │       │   │   ├── resource.py
+│   │       │   │   ├── ride.py
+│   │       │   │   ├── rita.py
+│   │       │   │   ├── rnc.py
+│   │       │   │   ├── roboconf.py
+│   │       │   │   ├── robotframework.py
+│   │       │   │   ├── ruby.py
+│   │       │   │   ├── rust.py
+│   │       │   │   ├── sas.py
+│   │       │   │   ├── savi.py
+│   │       │   │   ├── scdoc.py
+│   │       │   │   ├── scripting.py
+│   │       │   │   ├── sgf.py
+│   │       │   │   ├── shell.py
+│   │       │   │   ├── sieve.py
+│   │       │   │   ├── slash.py
+│   │       │   │   ├── smalltalk.py
+│   │       │   │   ├── smithy.py
+│   │       │   │   ├── smv.py
+│   │       │   │   ├── snobol.py
+│   │       │   │   ├── solidity.py
+│   │       │   │   ├── soong.py
+│   │       │   │   ├── sophia.py
+│   │       │   │   ├── special.py
+│   │       │   │   ├── spice.py
+│   │       │   │   ├── sql.py
+│   │       │   │   ├── srcinfo.py
+│   │       │   │   ├── stata.py
+│   │       │   │   ├── supercollider.py
+│   │       │   │   ├── tablegen.py
+│   │       │   │   ├── tact.py
+│   │       │   │   ├── tal.py
+│   │       │   │   ├── tcl.py
+│   │       │   │   ├── teal.py
+│   │       │   │   ├── templates.py
+│   │       │   │   ├── teraterm.py
+│   │       │   │   ├── testing.py
+│   │       │   │   ├── text.py
+│   │       │   │   ├── textedit.py
+│   │       │   │   ├── textfmts.py
+│   │       │   │   ├── theorem.py
+│   │       │   │   ├── thingsdb.py
+│   │       │   │   ├── tlb.py
+│   │       │   │   ├── tls.py
+│   │       │   │   ├── tnt.py
+│   │       │   │   ├── trafficscript.py
+│   │       │   │   ├── typoscript.py
+│   │       │   │   ├── typst.py
+│   │       │   │   ├── ul4.py
+│   │       │   │   ├── unicon.py
+│   │       │   │   ├── urbi.py
+│   │       │   │   ├── usd.py
+│   │       │   │   ├── varnish.py
+│   │       │   │   ├── verification.py
+│   │       │   │   ├── verifpal.py
+│   │       │   │   ├── vip.py
+│   │       │   │   ├── vyper.py
+│   │       │   │   ├── web.py
+│   │       │   │   ├── webassembly.py
+│   │       │   │   ├── webidl.py
+│   │       │   │   ├── webmisc.py
+│   │       │   │   ├── wgsl.py
+│   │       │   │   ├── whiley.py
+│   │       │   │   ├── wowtoc.py
+│   │       │   │   ├── wren.py
+│   │       │   │   ├── x10.py
+│   │       │   │   ├── xorg.py
+│   │       │   │   ├── yang.py
+│   │       │   │   ├── yara.py
+│   │       │   │   └── zig.py
+│   │       │   ├── styles
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── _mapping.cpython-313.pyc
+│   │       │   │   │   ├── abap.cpython-313.pyc
+│   │       │   │   │   ├── algol_nu.cpython-313.pyc
+│   │       │   │   │   ├── algol.cpython-313.pyc
+│   │       │   │   │   ├── arduino.cpython-313.pyc
+│   │       │   │   │   ├── autumn.cpython-313.pyc
+│   │       │   │   │   ├── borland.cpython-313.pyc
+│   │       │   │   │   ├── bw.cpython-313.pyc
+│   │       │   │   │   ├── coffee.cpython-313.pyc
+│   │       │   │   │   ├── colorful.cpython-313.pyc
+│   │       │   │   │   ├── default.cpython-313.pyc
+│   │       │   │   │   ├── dracula.cpython-313.pyc
+│   │       │   │   │   ├── emacs.cpython-313.pyc
+│   │       │   │   │   ├── friendly_grayscale.cpython-313.pyc
+│   │       │   │   │   ├── friendly.cpython-313.pyc
+│   │       │   │   │   ├── fruity.cpython-313.pyc
+│   │       │   │   │   ├── gh_dark.cpython-313.pyc
+│   │       │   │   │   ├── gruvbox.cpython-313.pyc
+│   │       │   │   │   ├── igor.cpython-313.pyc
+│   │       │   │   │   ├── inkpot.cpython-313.pyc
+│   │       │   │   │   ├── lightbulb.cpython-313.pyc
+│   │       │   │   │   ├── lilypond.cpython-313.pyc
+│   │       │   │   │   ├── lovelace.cpython-313.pyc
+│   │       │   │   │   ├── manni.cpython-313.pyc
+│   │       │   │   │   ├── material.cpython-313.pyc
+│   │       │   │   │   ├── monokai.cpython-313.pyc
+│   │       │   │   │   ├── murphy.cpython-313.pyc
+│   │       │   │   │   ├── native.cpython-313.pyc
+│   │       │   │   │   ├── night_owl.cpython-313.pyc
+│   │       │   │   │   ├── nord.cpython-313.pyc
+│   │       │   │   │   ├── onedark.cpython-313.pyc
+│   │       │   │   │   ├── paraiso_dark.cpython-313.pyc
+│   │       │   │   │   ├── paraiso_light.cpython-313.pyc
+│   │       │   │   │   ├── pastie.cpython-313.pyc
+│   │       │   │   │   ├── perldoc.cpython-313.pyc
+│   │       │   │   │   ├── rainbow_dash.cpython-313.pyc
+│   │       │   │   │   ├── rrt.cpython-313.pyc
+│   │       │   │   │   ├── sas.cpython-313.pyc
+│   │       │   │   │   ├── solarized.cpython-313.pyc
+│   │       │   │   │   ├── staroffice.cpython-313.pyc
+│   │       │   │   │   ├── stata_dark.cpython-313.pyc
+│   │       │   │   │   ├── stata_light.cpython-313.pyc
+│   │       │   │   │   ├── tango.cpython-313.pyc
+│   │       │   │   │   ├── trac.cpython-313.pyc
+│   │       │   │   │   ├── vim.cpython-313.pyc
+│   │       │   │   │   ├── vs.cpython-313.pyc
+│   │       │   │   │   ├── xcode.cpython-313.pyc
+│   │       │   │   │   └── zenburn.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── _mapping.py
+│   │       │   │   ├── abap.py
+│   │       │   │   ├── algol_nu.py
+│   │       │   │   ├── algol.py
+│   │       │   │   ├── arduino.py
+│   │       │   │   ├── autumn.py
+│   │       │   │   ├── borland.py
+│   │       │   │   ├── bw.py
+│   │       │   │   ├── coffee.py
+│   │       │   │   ├── colorful.py
+│   │       │   │   ├── default.py
+│   │       │   │   ├── dracula.py
+│   │       │   │   ├── emacs.py
+│   │       │   │   ├── friendly_grayscale.py
+│   │       │   │   ├── friendly.py
+│   │       │   │   ├── fruity.py
+│   │       │   │   ├── gh_dark.py
+│   │       │   │   ├── gruvbox.py
+│   │       │   │   ├── igor.py
+│   │       │   │   ├── inkpot.py
+│   │       │   │   ├── lightbulb.py
+│   │       │   │   ├── lilypond.py
+│   │       │   │   ├── lovelace.py
+│   │       │   │   ├── manni.py
+│   │       │   │   ├── material.py
+│   │       │   │   ├── monokai.py
+│   │       │   │   ├── murphy.py
+│   │       │   │   ├── native.py
+│   │       │   │   ├── night_owl.py
+│   │       │   │   ├── nord.py
+│   │       │   │   ├── onedark.py
+│   │       │   │   ├── paraiso_dark.py
+│   │       │   │   ├── paraiso_light.py
+│   │       │   │   ├── pastie.py
+│   │       │   │   ├── perldoc.py
+│   │       │   │   ├── rainbow_dash.py
+│   │       │   │   ├── rrt.py
+│   │       │   │   ├── sas.py
+│   │       │   │   ├── solarized.py
+│   │       │   │   ├── staroffice.py
+│   │       │   │   ├── stata_dark.py
+│   │       │   │   ├── stata_light.py
+│   │       │   │   ├── tango.py
+│   │       │   │   ├── trac.py
+│   │       │   │   ├── vim.py
+│   │       │   │   ├── vs.py
+│   │       │   │   ├── xcode.py
+│   │       │   │   └── zenburn.py
+│   │       │   ├── __init__.py
+│   │       │   ├── __main__.py
+│   │       │   ├── cmdline.py
+│   │       │   ├── console.py
+│   │       │   ├── filter.py
+│   │       │   ├── formatter.py
+│   │       │   ├── lexer.py
+│   │       │   ├── modeline.py
+│   │       │   ├── plugin.py
+│   │       │   ├── regexopt.py
+│   │       │   ├── scanner.py
+│   │       │   ├── sphinxext.py
+│   │       │   ├── style.py
+│   │       │   ├── token.py
+│   │       │   ├── unistring.py
+│   │       │   └── util.py
+│   │       ├── pygments-2.21.0.dist-info
+│   │       │   ├── licenses
+│   │       │   │   ├── AUTHORS
+│   │       │   │   └── LICENSE
+│   │       │   ├── entry_points.txt
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   └── WHEEL
+│   │       ├── pytest
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   └── __main__.cpython-313.pyc
+│   │       │   ├── __init__.py
+│   │       │   ├── __main__.py
+│   │       │   └── py.typed
+│   │       ├── pytest-9.2.0.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE
+│   │       │   ├── entry_points.txt
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   ├── REQUESTED
+│   │       │   ├── top_level.txt
+│   │       │   └── WHEEL
+│   │       ├── python_dotenv-1.2.4.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE
+│   │       │   ├── entry_points.txt
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   ├── top_level.txt
+│   │       │   └── WHEEL
+│   │       ├── pyyaml-6.0.4.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   ├── top_level.txt
+│   │       │   └── WHEEL
+│   │       ├── ruff
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── __main__.cpython-313.pyc
+│   │       │   │   └── _find_ruff.cpython-313.pyc
+│   │       │   ├── __init__.py
+│   │       │   ├── __main__.py
+│   │       │   └── _find_ruff.py
+│   │       ├── ruff-0.17.6.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE
+│   │       │   ├── sboms
+│   │       │   │   └── ruff.cyclonedx.json
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   ├── REQUESTED
+│   │       │   └── WHEEL
+│   │       ├── starlette
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── _exception_handler.cpython-313.pyc
+│   │       │   │   ├── _utils.cpython-313.pyc
+│   │       │   │   ├── applications.cpython-313.pyc
+│   │       │   │   ├── authentication.cpython-313.pyc
+│   │       │   │   ├── background.cpython-313.pyc
+│   │       │   │   ├── concurrency.cpython-313.pyc
+│   │       │   │   ├── config.cpython-313.pyc
+│   │       │   │   ├── convertors.cpython-313.pyc
+│   │       │   │   ├── datastructures.cpython-313.pyc
+│   │       │   │   ├── endpoints.cpython-313.pyc
+│   │       │   │   ├── exceptions.cpython-313.pyc
+│   │       │   │   ├── formparsers.cpython-313.pyc
+│   │       │   │   ├── requests.cpython-313.pyc
+│   │       │   │   ├── responses.cpython-313.pyc
+│   │       │   │   ├── routing.cpython-313.pyc
+│   │       │   │   ├── schemas.cpython-313.pyc
+│   │       │   │   ├── staticfiles.cpython-313.pyc
+│   │       │   │   ├── status.cpython-313.pyc
+│   │       │   │   ├── templating.cpython-313.pyc
+│   │       │   │   ├── testclient.cpython-313.pyc
+│   │       │   │   ├── types.cpython-313.pyc
+│   │       │   │   └── websockets.cpython-313.pyc
+│   │       │   ├── middleware
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── authentication.cpython-313.pyc
+│   │       │   │   │   ├── base.cpython-313.pyc
+│   │       │   │   │   ├── body_limit.cpython-313.pyc
+│   │       │   │   │   ├── cors.cpython-313.pyc
+│   │       │   │   │   ├── errors.cpython-313.pyc
+│   │       │   │   │   ├── exceptions.cpython-313.pyc
+│   │       │   │   │   ├── gzip.cpython-313.pyc
+│   │       │   │   │   ├── httpsredirect.cpython-313.pyc
+│   │       │   │   │   ├── opentelemetry.cpython-313.pyc
+│   │       │   │   │   ├── sessions.cpython-313.pyc
+│   │       │   │   │   ├── trustedhost.cpython-313.pyc
+│   │       │   │   │   └── wsgi.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── authentication.py
+│   │       │   │   ├── base.py
+│   │       │   │   ├── body_limit.py
+│   │       │   │   ├── cors.py
+│   │       │   │   ├── errors.py
+│   │       │   │   ├── exceptions.py
+│   │       │   │   ├── gzip.py
+│   │       │   │   ├── httpsredirect.py
+│   │       │   │   ├── opentelemetry.py
+│   │       │   │   ├── sessions.py
+│   │       │   │   ├── trustedhost.py
+│   │       │   │   └── wsgi.py
+│   │       │   ├── __init__.py
+│   │       │   ├── _exception_handler.py
+│   │       │   ├── _utils.py
+│   │       │   ├── applications.py
+│   │       │   ├── authentication.py
+│   │       │   ├── background.py
+│   │       │   ├── concurrency.py
+│   │       │   ├── config.py
+│   │       │   ├── convertors.py
+│   │       │   ├── datastructures.py
+│   │       │   ├── endpoints.py
+│   │       │   ├── exceptions.py
+│   │       │   ├── formparsers.py
+│   │       │   ├── py.typed
+│   │       │   ├── requests.py
+│   │       │   ├── responses.py
+│   │       │   ├── routing.py
+│   │       │   ├── schemas.py
+│   │       │   ├── staticfiles.py
+│   │       │   ├── status.py
+│   │       │   ├── templating.py
+│   │       │   ├── testclient.py
+│   │       │   ├── types.py
+│   │       │   └── websockets.py
+│   │       ├── starlette-1.10.0.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE.md
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   └── WHEEL
+│   │       ├── typing_extensions-4.16.0.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   └── WHEEL
+│   │       ├── typing_inspection
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── introspection.cpython-313.pyc
+│   │       │   │   └── typing_objects.cpython-313.pyc
+│   │       │   ├── __init__.py
+│   │       │   ├── introspection.py
+│   │       │   ├── py.typed
+│   │       │   ├── typing_objects.py
+│   │       │   └── typing_objects.pyi
+│   │       ├── typing_inspection-0.4.5.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   └── WHEEL
+│   │       ├── uvicorn
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── __main__.cpython-313.pyc
+│   │       │   │   ├── _ansi.cpython-313.pyc
+│   │       │   │   ├── _compat.cpython-313.pyc
+│   │       │   │   ├── _subprocess.cpython-313.pyc
+│   │       │   │   ├── _types.cpython-313.pyc
+│   │       │   │   ├── _version.cpython-313.pyc
+│   │       │   │   ├── config.cpython-313.pyc
+│   │       │   │   ├── importer.cpython-313.pyc
+│   │       │   │   ├── logging.cpython-313.pyc
+│   │       │   │   ├── main.cpython-313.pyc
+│   │       │   │   ├── server.cpython-313.pyc
+│   │       │   │   └── workers.cpython-313.pyc
+│   │       │   ├── lifespan
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── off.cpython-313.pyc
+│   │       │   │   │   └── on.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── off.py
+│   │       │   │   └── on.py
+│   │       │   ├── loops
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── asyncio.cpython-313.pyc
+│   │       │   │   │   ├── auto.cpython-313.pyc
+│   │       │   │   │   ├── uvloop.cpython-313.pyc
+│   │       │   │   │   └── zuvloop.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── asyncio.py
+│   │       │   │   ├── auto.py
+│   │       │   │   ├── uvloop.py
+│   │       │   │   └── zuvloop.py
+│   │       │   ├── middleware
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── asgi2.cpython-313.pyc
+│   │       │   │   │   ├── message_logger.cpython-313.pyc
+│   │       │   │   │   ├── proxy_headers.cpython-313.pyc
+│   │       │   │   │   └── wsgi.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── asgi2.py
+│   │       │   │   ├── message_logger.py
+│   │       │   │   ├── proxy_headers.py
+│   │       │   │   └── wsgi.py
+│   │       │   ├── protocols
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   └── utils.cpython-313.pyc
+│   │       │   │   ├── http
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── auto_zttp_impl.cpython-313.pyc
+│   │       │   │   │   │   ├── auto.cpython-313.pyc
+│   │       │   │   │   │   ├── flow_control.cpython-313.pyc
+│   │       │   │   │   │   ├── h11_impl.cpython-313.pyc
+│   │       │   │   │   │   ├── httptools_impl.cpython-313.pyc
+│   │       │   │   │   │   ├── zttp_h2_impl.cpython-313.pyc
+│   │       │   │   │   │   └── zttp_impl.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── auto_zttp_impl.py
+│   │       │   │   │   ├── auto.py
+│   │       │   │   │   ├── flow_control.py
+│   │       │   │   │   ├── h11_impl.py
+│   │       │   │   │   ├── httptools_impl.py
+│   │       │   │   │   ├── zttp_h2_impl.py
+│   │       │   │   │   └── zttp_impl.py
+│   │       │   │   ├── websockets
+│   │       │   │   │   ├── __pycache__
+│   │       │   │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   │   ├── auto.cpython-313.pyc
+│   │       │   │   │   │   ├── websockets_impl.cpython-313.pyc
+│   │       │   │   │   │   ├── websockets_sansio_impl.cpython-313.pyc
+│   │       │   │   │   │   └── wsproto_impl.cpython-313.pyc
+│   │       │   │   │   ├── __init__.py
+│   │       │   │   │   ├── auto.py
+│   │       │   │   │   ├── websockets_impl.py
+│   │       │   │   │   ├── websockets_sansio_impl.py
+│   │       │   │   │   └── wsproto_impl.py
+│   │       │   │   ├── __init__.py
+│   │       │   │   └── utils.py
+│   │       │   ├── supervisors
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── basereload.cpython-313.pyc
+│   │       │   │   │   ├── multiprocess.cpython-313.pyc
+│   │       │   │   │   ├── statreload.cpython-313.pyc
+│   │       │   │   │   └── watchfilesreload.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── basereload.py
+│   │       │   │   ├── multiprocess.py
+│   │       │   │   ├── statreload.py
+│   │       │   │   └── watchfilesreload.py
+│   │       │   ├── __init__.py
+│   │       │   ├── __main__.py
+│   │       │   ├── _ansi.py
+│   │       │   ├── _compat.py
+│   │       │   ├── _subprocess.py
+│   │       │   ├── _types.py
+│   │       │   ├── _version.py
+│   │       │   ├── config.py
+│   │       │   ├── importer.py
+│   │       │   ├── logging.py
+│   │       │   ├── main.py
+│   │       │   ├── py.typed
+│   │       │   ├── server.py
+│   │       │   └── workers.py
+│   │       ├── uvicorn-0.55.0.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE.md
+│   │       │   ├── entry_points.txt
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   ├── REQUESTED
+│   │       │   └── WHEEL
+│   │       ├── watchfiles
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── __main__.cpython-313.pyc
+│   │       │   │   ├── cli.cpython-313.pyc
+│   │       │   │   ├── filters.cpython-313.pyc
+│   │       │   │   ├── main.cpython-313.pyc
+│   │       │   │   ├── run.cpython-313.pyc
+│   │       │   │   └── version.cpython-313.pyc
+│   │       │   ├── __init__.py
+│   │       │   ├── __main__.py
+│   │       │   ├── _rust_notify.pyd
+│   │       │   ├── _rust_notify.pyi
+│   │       │   ├── cli.py
+│   │       │   ├── filters.py
+│   │       │   ├── main.py
+│   │       │   ├── py.typed
+│   │       │   ├── run.py
+│   │       │   └── version.py
+│   │       ├── watchfiles-1.3.0.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE
+│   │       │   ├── sboms
+│   │       │   │   └── watchfiles_rust_notify.cyclonedx.json
+│   │       │   ├── entry_points.txt
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   └── WHEEL
+│   │       ├── websockets
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── __main__.cpython-313.pyc
+│   │       │   │   ├── auth.cpython-313.pyc
+│   │       │   │   ├── cli.cpython-313.pyc
+│   │       │   │   ├── client.cpython-313.pyc
+│   │       │   │   ├── connection.cpython-313.pyc
+│   │       │   │   ├── datastructures.cpython-313.pyc
+│   │       │   │   ├── exceptions.cpython-313.pyc
+│   │       │   │   ├── frames.cpython-313.pyc
+│   │       │   │   ├── headers.cpython-313.pyc
+│   │       │   │   ├── http11.cpython-313.pyc
+│   │       │   │   ├── imports.cpython-313.pyc
+│   │       │   │   ├── protocol.cpython-313.pyc
+│   │       │   │   ├── proxy.cpython-313.pyc
+│   │       │   │   ├── server.cpython-313.pyc
+│   │       │   │   ├── streams.cpython-313.pyc
+│   │       │   │   ├── typing.cpython-313.pyc
+│   │       │   │   ├── uri.cpython-313.pyc
+│   │       │   │   ├── utils.cpython-313.pyc
+│   │       │   │   └── version.cpython-313.pyc
+│   │       │   ├── asyncio
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── client.cpython-313.pyc
+│   │       │   │   │   ├── connection.cpython-313.pyc
+│   │       │   │   │   ├── messages.cpython-313.pyc
+│   │       │   │   │   ├── router.cpython-313.pyc
+│   │       │   │   │   └── server.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── client.py
+│   │       │   │   ├── connection.py
+│   │       │   │   ├── messages.py
+│   │       │   │   ├── router.py
+│   │       │   │   └── server.py
+│   │       │   ├── extensions
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── base.cpython-313.pyc
+│   │       │   │   │   └── permessage_deflate.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── base.py
+│   │       │   │   └── permessage_deflate.py
+│   │       │   ├── legacy
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── auth.cpython-313.pyc
+│   │       │   │   │   ├── client.cpython-313.pyc
+│   │       │   │   │   ├── exceptions.cpython-313.pyc
+│   │       │   │   │   ├── framing.cpython-313.pyc
+│   │       │   │   │   ├── handshake.cpython-313.pyc
+│   │       │   │   │   ├── http.cpython-313.pyc
+│   │       │   │   │   ├── protocol.cpython-313.pyc
+│   │       │   │   │   └── server.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── auth.py
+│   │       │   │   ├── client.py
+│   │       │   │   ├── exceptions.py
+│   │       │   │   ├── framing.py
+│   │       │   │   ├── handshake.py
+│   │       │   │   ├── http.py
+│   │       │   │   ├── protocol.py
+│   │       │   │   └── server.py
+│   │       │   ├── sync
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── client.cpython-313.pyc
+│   │       │   │   │   ├── connection.cpython-313.pyc
+│   │       │   │   │   ├── messages.cpython-313.pyc
+│   │       │   │   │   ├── router.cpython-313.pyc
+│   │       │   │   │   ├── server.cpython-313.pyc
+│   │       │   │   │   └── utils.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── client.py
+│   │       │   │   ├── connection.py
+│   │       │   │   ├── messages.py
+│   │       │   │   ├── router.py
+│   │       │   │   ├── server.py
+│   │       │   │   └── utils.py
+│   │       │   ├── trio
+│   │       │   │   ├── __pycache__
+│   │       │   │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   │   ├── client.cpython-313.pyc
+│   │       │   │   │   ├── connection.cpython-313.pyc
+│   │       │   │   │   ├── messages.cpython-313.pyc
+│   │       │   │   │   ├── router.cpython-313.pyc
+│   │       │   │   │   ├── server.cpython-313.pyc
+│   │       │   │   │   └── utils.cpython-313.pyc
+│   │       │   │   ├── __init__.py
+│   │       │   │   ├── client.py
+│   │       │   │   ├── connection.py
+│   │       │   │   ├── messages.py
+│   │       │   │   ├── router.py
+│   │       │   │   ├── server.py
+│   │       │   │   └── utils.py
+│   │       │   ├── __init__.py
+│   │       │   ├── __main__.py
+│   │       │   ├── auth.py
+│   │       │   ├── cli.py
+│   │       │   ├── client.py
+│   │       │   ├── connection.py
+│   │       │   ├── datastructures.py
+│   │       │   ├── exceptions.py
+│   │       │   ├── frames.py
+│   │       │   ├── headers.py
+│   │       │   ├── http11.py
+│   │       │   ├── imports.py
+│   │       │   ├── protocol.py
+│   │       │   ├── proxy.py
+│   │       │   ├── py.typed
+│   │       │   ├── server.py
+│   │       │   ├── speedups.c
+│   │       │   ├── speedups.cp313-win_amd64.pyd
+│   │       │   ├── speedups.pyi
+│   │       │   ├── streams.py
+│   │       │   ├── typing.py
+│   │       │   ├── uri.py
+│   │       │   ├── utils.py
+│   │       │   └── version.py
+│   │       ├── websockets-17.4.dist-info
+│   │       │   ├── licenses
+│   │       │   │   └── LICENSE
+│   │       │   ├── entry_points.txt
+│   │       │   ├── INSTALLER
+│   │       │   ├── METADATA
+│   │       │   ├── RECORD
+│   │       │   ├── top_level.txt
+│   │       │   └── WHEEL
+│   │       ├── yaml
+│   │       │   ├── __pycache__
+│   │       │   │   ├── __init__.cpython-313.pyc
+│   │       │   │   ├── composer.cpython-313.pyc
+│   │       │   │   ├── constructor.cpython-313.pyc
+│   │       │   │   ├── cyaml.cpython-313.pyc
+│   │       │   │   ├── dumper.cpython-313.pyc
+│   │       │   │   ├── emitter.cpython-313.pyc
+│   │       │   │   ├── error.cpython-313.pyc
+│   │       │   │   ├── events.cpython-313.pyc
+│   │       │   │   ├── loader.cpython-313.pyc
+│   │       │   │   ├── nodes.cpython-313.pyc
+│   │       │   │   ├── parser.cpython-313.pyc
+│   │       │   │   ├── reader.cpython-313.pyc
+│   │       │   │   ├── representer.cpython-313.pyc
+│   │       │   │   ├── resolver.cpython-313.pyc
+│   │       │   │   ├── scanner.cpython-313.pyc
+│   │       │   │   ├── serializer.cpython-313.pyc
+│   │       │   │   └── tokens.cpython-313.pyc
+│   │       │   ├── __init__.py
+│   │       │   ├── _yaml.cp313-win_amd64.pyd
+│   │       │   ├── composer.py
+│   │       │   ├── constructor.py
+│   │       │   ├── cyaml.py
+│   │       │   ├── dumper.py
+│   │       │   ├── emitter.py
+│   │       │   ├── error.py
+│   │       │   ├── events.py
+│   │       │   ├── loader.py
+│   │       │   ├── nodes.py
+│   │       │   ├── parser.py
+│   │       │   ├── reader.py
+│   │       │   ├── representer.py
+│   │       │   ├── resolver.py
+│   │       │   ├── scanner.py
+│   │       │   ├── serializer.py
+│   │       │   └── tokens.py
+│   │       ├── py.py
+│   │       └── typing_extensions.py
+│   ├── Scripts
+│   │   ├── activate
+│   │   ├── activate.bat
+│   │   ├── activate.fish
+│   │   ├── Activate.ps1
+│   │   ├── deactivate.bat
+│   │   ├── dotenv.exe
+│   │   ├── fastapi.exe
+│   │   ├── httpx.exe
+│   │   ├── idna.exe
+│   │   ├── pip.exe
+│   │   ├── pip3.13.exe
+│   │   ├── pip3.exe
+│   │   ├── py.test.exe
+│   │   ├── pygmentize.exe
+│   │   ├── pytest.exe
+│   │   ├── python.exe
+│   │   ├── pythonw.exe
+│   │   ├── ruff.exe
+│   │   ├── uvicorn.exe
+│   │   ├── watchfiles.exe
+│   │   └── websockets.exe
+│   ├── .gitignore
+│   └── pyvenv.cfg
+│   app
+│   ├── __pycache__
+│   │   ├── __init__.cpython-313.pyc
+│   │   ├── main.cpython-313.pyc
+│   │   └── observability.cpython-313.pyc
+│   ├── __init__.py
+│   ├── main.py
+│   └── observability.py
+│   monitoring
+│   ├── grafana
+│   │   ├── dashboards
+│   │   │   └── url-shortener.json
+│   │   └── provisioning
+│   │       ├── dashboards
+│   │       │   └── dashboards.yml
+│   │       └── datasources
+│   │           └── prometheus.yml
+│   └── prometheus.yml
+│   scripts
+│   ├── setup_repo.py
+│   └── traffic.py
+│   tests
+│   ├── __pycache__
+│   │   ├── test_api.cpython-313-pytest-8.3.3.pyc
+│   │   └── test_api.cpython-313-pytest-9.2.0.pyc
+│   └── test_api.py
+│   .dockerignore
+│   .gitignore
+│   docker-compose.yml
+│   Dockerfile
+│   README.md
+│   requirements-dev.txt
+│   requirements.txt

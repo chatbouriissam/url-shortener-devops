@@ -37,3 +37,9 @@ def test_invalid_url_rejected():
 def test_unknown_code_404():
     assert client.get("/nope", follow_redirects=False).status_code == 404
     assert client.get("/stats/nope").status_code == 404
+
+
+def test_metrics_exposed():
+    client.get("/health")
+    body = client.get("/metrics").text
+    assert "http_requests_total" in body
