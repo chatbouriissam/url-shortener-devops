@@ -5,11 +5,14 @@ import time
 from datetime import UTC, datetime
 
 from fastapi import FastAPI, Request, Response
+from opentelemetry import trace
 from prometheus_client import CONTENT_TYPE_LATEST, Counter, Histogram, generate_latest
 
 REQUESTS = Counter("http_requests_total", "Total HTTP requests", ["method", "path", "status"])
 LATENCY = Histogram("http_request_duration_seconds", "Request latency in seconds", ["method", "path"])
-QUIET_PATHS = {"/metrics", "/health"}  # scrapes and probes would flood the logs
+QUIET_PATHS = {"/metrics", "/health"}  # scrapes and probes would flood logs and traces
+# FastAPI's built-in OpenTelemetry: we only keep traces (metrics are Prometheus, logs are ours).
+TELEMETRY = {"metrics": False, "logs": False, "exclude": lambda scope: scope["path"] in QUIET_PATHS}
 logger = logging.getLogger("app")
 
 
@@ -59,6 +62,9 @@ def setup_observability(app: FastAPI) -> None:
                 level = logging.ERROR if status >= 500 else logging.WARNING if status >= 400 else logging.INFO
                 fields = {"method": request.method, "path": path, "url": request.url.path,
                           "status": status, "duration_ms": round(duration * 1000, 2)}
+                ctx = trace.get_current_span().get_span_context()  # span opened by FastAPI
+                if ctx.is_valid:
+                    fields["trace_id"] = format(ctx.trace_id, "032x")  # links a log line to its trace
                 if error:
                     fields["error"] = error
                 logger.log(level, "request completed", extra={"fields": fields})
