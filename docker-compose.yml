@@ -2,12 +2,25 @@ services:
   api:
     build: .
     ports: ["8000:8000"]
+    environment:
+      FASTAPI_OTEL_AUTO_CONFIGURE: "true"
+      OTEL_EXPORTER_OTLP_ENDPOINT: http://jaeger:4318
+      OTEL_SERVICE_NAME: url-shortener
+    depends_on: [jaeger]
+
+  jaeger:
+    image: jaegertracing/all-in-one:1.76.0
+    environment:
+      COLLECTOR_OTLP_ENABLED: "true"
+    ports: ["16686:16686"]   # Jaeger UI
+
   prometheus:
     image: prom/prometheus:v2.54.1
     volumes:
       - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
     ports: ["9090:9090"]
     depends_on: [api]
+
   grafana:
     image: grafana/grafana:11.2.0
     ports: ["3000:3000"]

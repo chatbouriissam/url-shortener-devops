@@ -5,9 +5,9 @@ from fastapi import FastAPI, HTTPException
 from fastapi.responses import RedirectResponse
 from pydantic import BaseModel
 
-from app.observability import setup_observability
+from app.observability import TELEMETRY, setup_observability
 
-app = FastAPI(title="URL Shortener")
+app = FastAPI(title="URL Shortener" , telemetry=TELEMETRY)
 setup_observability(app)
 store: dict[str, dict] = {}  # code -> {"url": ..., "clicks": ...}
 
