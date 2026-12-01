@@ -1,22 +1,67 @@
+import json
+import logging
+import sys
 import time
+from datetime import UTC, datetime
 
 from fastapi import FastAPI, Request, Response
 from prometheus_client import CONTENT_TYPE_LATEST, Counter, Histogram, generate_latest
 
 REQUESTS = Counter("http_requests_total", "Total HTTP requests", ["method", "path", "status"])
 LATENCY = Histogram("http_request_duration_seconds", "Request latency in seconds", ["method", "path"])
+QUIET_PATHS = {"/metrics", "/health"}  # scrapes and probes would flood the logs
+logger = logging.getLogger("app")
 
 
-def setup_metrics(app: FastAPI) -> None:
+class JsonFormatter(logging.Formatter):
+    """One JSON object per line: easy to search, filter and ship to a log platform."""
+
+    def format(self, record: logging.LogRecord) -> str:
+        created = datetime.fromtimestamp(record.created, UTC)
+        entry = {
+            "timestamp": created.isoformat(timespec="milliseconds"),
+            "level": record.levelname,
+            "message": record.getMessage(),
+            **getattr(record, "fields", {}),
+        }
+        return json.dumps(entry)
+
+
+def setup_logging() -> None:
+    if not logger.handlers:  # no duplicate handlers on reload or repeated imports
+        handler = logging.StreamHandler(sys.stdout)
+        handler.setFormatter(JsonFormatter())
+        logger.addHandler(handler)
+    logger.setLevel(logging.INFO)
+
+
+def setup_observability(app: FastAPI) -> None:
+    setup_logging()
+
     @app.middleware("http")
     async def track(request: Request, call_next):
         start = time.perf_counter()
-        response = await call_next(request)
-        route = request.scope.get("route")
-        path = route.path if route else "unmatched"  # template, not raw URL: keeps labels few
-        REQUESTS.labels(request.method, path, response.status_code).inc()
-        LATENCY.labels(request.method, path).observe(time.perf_counter() - start)
-        return response
+        status, error = 500, None
+        try:
+            response = await call_next(request)
+            status = response.status_code
+            return response
+        except Exception as exc:
+            error = type(exc).__name__
+            raise
+        finally:
+            duration = time.perf_counter() - start
+            route = request.scope.get("route")
+            path = route.path if route else "unmatched"  # template, not raw URL: keeps labels few
+            REQUESTS.labels(request.method, path, status).inc()
+            LATENCY.labels(request.method, path).observe(duration)
+            if path not in QUIET_PATHS:
+                level = logging.ERROR if status >= 500 else logging.WARNING if status >= 400 else logging.INFO
+                fields = {"method": request.method, "path": path, "url": request.url.path,
+                          "status": status, "duration_ms": round(duration * 1000, 2)}
+                if error:
+                    fields["error"] = error
+                logger.log(level, "request completed", extra={"fields": fields})
 
     @app.get("/metrics", include_in_schema=False)
     def metrics():

@@ -1,0 +1,40 @@
+INFO:     172.18.0.1:40238 - "GET /stats/1qHEjhQ HTTP/1.1" 200 OK
+{"timestamp": "2026-12-01T10:58:34.231+00:00", "level": "INFO", "message": "request completed", "method": "GET", "path": "/{code}", "url": "/2eHFziI", "status": 307, "duration_ms": 1.52}
+INFO:     172.18.0.1:40238 - "GET /2eHFziI HTTP/1.1" 307 Temporary Redirect
+{"timestamp": "2026-12-01T10:58:34.481+00:00", "level": "INFO", "message": "request completed", "method": "POST", "path": "/shorten", "url": "/shorten", "status": 201, "duration_ms": 43.95}
+INFO:     172.18.0.1:40238 - "POST /shorten HTTP/1.1" 201 Created
+{"timestamp": "2026-12-01T10:58:34.729+00:00", "level": "WARNING", "message": "request completed", "method": "POST", "path": "/shorten", "url": "/shorten", "status": 400, "duration_ms": 41.54}
+INFO:     172.18.0.1:40238 - "POST /shorten HTTP/1.1" 400 Bad Request
+{"timestamp": "2026-12-01T10:58:34.977+00:00", "level": "WARNING", "message": "request completed", "method": "POST", "path": "/shorten", "url": "/shorten", "status": 400, "duration_ms": 43.29}
+INFO:     172.18.0.1:40238 - "POST /shorten HTTP/1.1" 400 Bad Request
+{"timestamp": "2026-12-01T10:58:35.183+00:00", "level": "INFO", "message": "request completed", "method": "GET", "path": "/{code}", "url": "/UiB2dR0", "status": 307, "duration_ms": 1.08}
+INFO:     172.18.0.1:40238 - "GET /UiB2dR0 HTTP/1.1" 307 Temporary Redirect
+{"timestamp": "2026-12-01T10:58:35.434+00:00", "level": "INFO", "message": "request completed", "method": "POST", "path": "/shorten", "url": "/shorten", "status": 201, "duration_ms": 46.43}
+INFO:     172.18.0.1:40238 - "POST /shorten HTTP/1.1" 201 Created
+{"timestamp": "2026-12-01T10:58:35.641+00:00", "level": "INFO", "message": "request completed", "method": "GET", "path": "/{code}", "url": "/kq6b6No", "status": 307, "duration_ms": 0.73}
+INFO:     172.18.0.1:40238 - "GET /kq6b6No HTTP/1.1" 307 Temporary Redirect
+{"timestamp": "2026-12-01T10:58:35.847+00:00", "level": "INFO", "message": "request completed", "method": "GET", "path": "/{code}", "url": "/UiB2dR0", "status": 307, "duration_ms": 1.51}
+INFO:     172.18.0.1:40238 - "GET /UiB2dR0 HTTP/1.1" 307 Temporary Redirect
+{"timestamp": "2026-12-01T10:58:36.096+00:00", "level": "INFO", "message": "request completed", "method": "POST", "path": "/shorten", "url": "/shorten", "status": 201, "duration_ms": 43.61}
+INFO:     172.18.0.1:40238 - "POST /shorten HTTP/1.1" 201 Created
+{"timestamp": "2026-12-01T10:58:36.344+00:00", "level": "INFO", "message": "request completed", "method": "POST", "path": "/shorten", "url": "/shorten", "status": 201, "duration_ms": 43.27}
+INFO:     172.18.0.1:40238 - "POST /shorten HTTP/1.1" 201 Created
+{"timestamp": "2026-12-01T10:58:36.593+00:00", "level": "INFO", "message": "request completed", "method": "POST", "path": "/shorten", "url": "/shorten", "status": 201, "duration_ms": 43.09}
+INFO:     172.18.0.1:40238 - "POST /shorten HTTP/1.1" 201 Created
+{"timestamp": "2026-12-01T10:58:36.797+00:00", "level": "INFO", "message": "request completed", "method": "GET", "path": "/{code}", "url": "/SFtQRhc", "status": 307, "duration_ms": 0.48}
+INFO:     172.18.0.1:40238 - "GET /SFtQRhc HTTP/1.1" 307 Temporary Redirect
+{"timestamp": "2026-12-01T10:58:37.002+00:00", "level": "INFO", "message": "request completed", "method": "GET", "path": "/{code}", "url": "/Dp6DCkE", "status": 307, "duration_ms": 0.9}
+INFO:     172.18.0.1:40238 - "GET /Dp6DCkE HTTP/1.1" 307 Temporary Redirect
+{"timestamp": "2026-12-01T10:58:37.251+00:00", "level": "INFO", "message": "request completed", "method": "POST", "path": "/shorten", "url": "/shorten", "status": 201, "duration_ms": 42.99}
+INFO:     172.18.0.1:40238 - "POST /shorten HTTP/1.1" 201 Created
+{"timestamp": "2026-12-01T10:58:37.497+00:00", "level": "INFO", "message": "request completed", "method": "POST", "path": "/shorten", "url": "/shorten", "status": 201, "duration_ms": 42.81}
+INFO:     172.18.0.1:40238 - "POST /shorten HTTP/1.1" 201 Created
+INFO:     172.18.0.3:56626 - "GET /metrics HTTP/1.1" 200 OK
+{"timestamp": "2026-12-01T10:58:37.704+00:00", "level": "INFO", "message": "request completed", "method": "GET", "path": "/{code}", "url": "/OF1aRXE", "status": 307, "duration_ms": 1.42}
+INFO:     172.18.0.1:40238 - "GET /OF1aRXE HTTP/1.1" 307 Temporary Redirect
+{"timestamp": "2026-12-01T10:58:37.910+00:00", "level": "INFO", "message": "request completed", "method": "GET", "path": "/{code}", "url": "/41w9hqc", "status": 307, "duration_ms": 1.13}
+INFO:     172.18.0.1:40238 - "GET /41w9hqc HTTP/1.1" 307 Temporary Redirect
+{"timestamp": "2026-12-01T10:58:38.117+00:00", "level": "INFO", "message": "request completed", "method": "GET", "path": "/{code}", "url": "/hCUmg_U", "status": 307, "duration_ms": 2.04}
+INFO:     172.18.0.1:40238 - "GET /hCUmg_U HTTP/1.1" 307 Temporary Redirect
+{"timestamp": "2026-12-01T10:58:38.366+00:00", "level": "INFO", "message": "request completed", "method": "POST", "path": "/shorten", "url": "/shorten", "status": 201, "duration_ms": 44.32}
+INFO:     172.18.0.1:40238 - "POST /shorten HTTP/1.1" 201 Created
