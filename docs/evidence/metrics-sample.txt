@@ -1,0 +1,128 @@
+# HELP python_gc_objects_collected_total Objects collected during gc
+# TYPE python_gc_objects_collected_total counter
+python_gc_objects_collected_total{generation="0"} 9180.0
+python_gc_objects_collected_total{generation="1"} 936.0
+python_gc_objects_collected_total{generation="2"} 451.0
+# HELP python_gc_objects_uncollectable_total Uncollectable objects found during GC
+# TYPE python_gc_objects_uncollectable_total counter
+python_gc_objects_uncollectable_total{generation="0"} 0.0
+python_gc_objects_uncollectable_total{generation="1"} 0.0
+python_gc_objects_uncollectable_total{generation="2"} 0.0
+# HELP python_gc_collections_total Number of times this generation was collected
+# TYPE python_gc_collections_total counter
+python_gc_collections_total{generation="0"} 138.0
+python_gc_collections_total{generation="1"} 12.0
+python_gc_collections_total{generation="2"} 1.0
+# HELP python_info Python platform information
+# TYPE python_info gauge
+python_info{implementation="CPython",major="3",minor="12",patchlevel="16",version="3.12.16"} 1.0
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes 3.21060864e+08
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 5.838848e+07
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1.79612159908e+09
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 3.47
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 16.0
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds 1.048576e+06
+# HELP http_requests_total Total HTTP requests
+# TYPE http_requests_total counter
+http_requests_total{method="GET",path="/metrics",status="200"} 53.0
+http_requests_total{method="POST",path="/shorten",status="201"} 229.0
+http_requests_total{method="GET",path="/{code}",status="404"} 92.0
+http_requests_total{method="GET",path="/{code}",status="307"} 299.0
+http_requests_total{method="GET",path="/stats/{code}",status="200"} 111.0
+http_requests_total{method="POST",path="/shorten",status="400"} 21.0
+# HELP http_requests_created Total HTTP requests
+# TYPE http_requests_created gauge
+http_requests_created{method="GET",path="/metrics",status="200"} 1.7961216100608368e+09
+http_requests_created{method="POST",path="/shorten",status="201"} 1.7961216135763621e+09
+http_requests_created{method="GET",path="/{code}",status="404"} 1.7961216140253778e+09
+http_requests_created{method="GET",path="/{code}",status="307"} 1.796121614475631e+09
+http_requests_created{method="GET",path="/stats/{code}",status="200"} 1.7961216154955933e+09
+http_requests_created{method="POST",path="/shorten",status="400"} 1.7961216241660478e+09
+# HELP http_request_duration_seconds Request latency in seconds
+# TYPE http_request_duration_seconds histogram
+http_request_duration_seconds_bucket{le="0.005",method="GET",path="/metrics"} 50.0
+http_request_duration_seconds_bucket{le="0.01",method="GET",path="/metrics"} 53.0
+http_request_duration_seconds_bucket{le="0.025",method="GET",path="/metrics"} 53.0
+http_request_duration_seconds_bucket{le="0.05",method="GET",path="/metrics"} 53.0
+http_request_duration_seconds_bucket{le="0.075",method="GET",path="/metrics"} 53.0
+http_request_duration_seconds_bucket{le="0.1",method="GET",path="/metrics"} 53.0
+http_request_duration_seconds_bucket{le="0.25",method="GET",path="/metrics"} 53.0
+http_request_duration_seconds_bucket{le="0.5",method="GET",path="/metrics"} 53.0
+http_request_duration_seconds_bucket{le="0.75",method="GET",path="/metrics"} 53.0
+http_request_duration_seconds_bucket{le="1.0",method="GET",path="/metrics"} 53.0
+http_request_duration_seconds_bucket{le="2.5",method="GET",path="/metrics"} 53.0
+http_request_duration_seconds_bucket{le="5.0",method="GET",path="/metrics"} 53.0
+http_request_duration_seconds_bucket{le="7.5",method="GET",path="/metrics"} 53.0
+http_request_duration_seconds_bucket{le="10.0",method="GET",path="/metrics"} 53.0
+http_request_duration_seconds_bucket{le="+Inf",method="GET",path="/metrics"} 53.0
+http_request_duration_seconds_count{method="GET",path="/metrics"} 53.0
+http_request_duration_seconds_sum{method="GET",path="/metrics"} 0.17099726000017768
+http_request_duration_seconds_bucket{le="0.005",method="POST",path="/shorten"} 4.0
+http_request_duration_seconds_bucket{le="0.01",method="POST",path="/shorten"} 4.0
+http_request_duration_seconds_bucket{le="0.025",method="POST",path="/shorten"} 4.0
+http_request_duration_seconds_bucket{le="0.05",method="POST",path="/shorten"} 250.0
+http_request_duration_seconds_bucket{le="0.075",method="POST",path="/shorten"} 250.0
+http_request_duration_seconds_bucket{le="0.1",method="POST",path="/shorten"} 250.0
+http_request_duration_seconds_bucket{le="0.25",method="POST",path="/shorten"} 250.0
+http_request_duration_seconds_bucket{le="0.5",method="POST",path="/shorten"} 250.0
+http_request_duration_seconds_bucket{le="0.75",method="POST",path="/shorten"} 250.0
+http_request_duration_seconds_bucket{le="1.0",method="POST",path="/shorten"} 250.0
+http_request_duration_seconds_bucket{le="2.5",method="POST",path="/shorten"} 250.0
+http_request_duration_seconds_bucket{le="5.0",method="POST",path="/shorten"} 250.0
+http_request_duration_seconds_bucket{le="7.5",method="POST",path="/shorten"} 250.0
+http_request_duration_seconds_bucket{le="10.0",method="POST",path="/shorten"} 250.0
+http_request_duration_seconds_bucket{le="+Inf",method="POST",path="/shorten"} 250.0
+http_request_duration_seconds_count{method="POST",path="/shorten"} 250.0
+http_request_duration_seconds_sum{method="POST",path="/shorten"} 10.646496197000289
+http_request_duration_seconds_bucket{le="0.005",method="GET",path="/{code}"} 387.0
+http_request_duration_seconds_bucket{le="0.01",method="GET",path="/{code}"} 390.0
+http_request_duration_seconds_bucket{le="0.025",method="GET",path="/{code}"} 390.0
+http_request_duration_seconds_bucket{le="0.05",method="GET",path="/{code}"} 390.0
+http_request_duration_seconds_bucket{le="0.075",method="GET",path="/{code}"} 390.0
+http_request_duration_seconds_bucket{le="0.1",method="GET",path="/{code}"} 391.0
+http_request_duration_seconds_bucket{le="0.25",method="GET",path="/{code}"} 391.0
+http_request_duration_seconds_bucket{le="0.5",method="GET",path="/{code}"} 391.0
+http_request_duration_seconds_bucket{le="0.75",method="GET",path="/{code}"} 391.0
+http_request_duration_seconds_bucket{le="1.0",method="GET",path="/{code}"} 391.0
+http_request_duration_seconds_bucket{le="2.5",method="GET",path="/{code}"} 391.0
+http_request_duration_seconds_bucket{le="5.0",method="GET",path="/{code}"} 391.0
+http_request_duration_seconds_bucket{le="7.5",method="GET",path="/{code}"} 391.0
+http_request_duration_seconds_bucket{le="10.0",method="GET",path="/{code}"} 391.0
+http_request_duration_seconds_bucket{le="+Inf",method="GET",path="/{code}"} 391.0
+http_request_duration_seconds_count{method="GET",path="/{code}"} 391.0
+http_request_duration_seconds_sum{method="GET",path="/{code}"} 0.47437026400018567
+http_request_duration_seconds_bucket{le="0.005",method="GET",path="/stats/{code}"} 110.0
+http_request_duration_seconds_bucket{le="0.01",method="GET",path="/stats/{code}"} 111.0
+http_request_duration_seconds_bucket{le="0.025",method="GET",path="/stats/{code}"} 111.0
+http_request_duration_seconds_bucket{le="0.05",method="GET",path="/stats/{code}"} 111.0
+http_request_duration_seconds_bucket{le="0.075",method="GET",path="/stats/{code}"} 111.0
+http_request_duration_seconds_bucket{le="0.1",method="GET",path="/stats/{code}"} 111.0
+http_request_duration_seconds_bucket{le="0.25",method="GET",path="/stats/{code}"} 111.0
+http_request_duration_seconds_bucket{le="0.5",method="GET",path="/stats/{code}"} 111.0
+http_request_duration_seconds_bucket{le="0.75",method="GET",path="/stats/{code}"} 111.0
+http_request_duration_seconds_bucket{le="1.0",method="GET",path="/stats/{code}"} 111.0
+http_request_duration_seconds_bucket{le="2.5",method="GET",path="/stats/{code}"} 111.0
+http_request_duration_seconds_bucket{le="5.0",method="GET",path="/stats/{code}"} 111.0
+http_request_duration_seconds_bucket{le="7.5",method="GET",path="/stats/{code}"} 111.0
+http_request_duration_seconds_bucket{le="10.0",method="GET",path="/stats/{code}"} 111.0
+http_request_duration_seconds_bucket{le="+Inf",method="GET",path="/stats/{code}"} 111.0
+http_request_duration_seconds_count{method="GET",path="/stats/{code}"} 111.0
+http_request_duration_seconds_sum{method="GET",path="/stats/{code}"} 0.12112436599977627
+# HELP http_request_duration_seconds_created Request latency in seconds
+# TYPE http_request_duration_seconds_created gauge
+http_request_duration_seconds_created{method="GET",path="/metrics"} 1.7961216100608568e+09
+http_request_duration_seconds_created{method="POST",path="/shorten"} 1.796121613576379e+09
+http_request_duration_seconds_created{method="GET",path="/{code}"} 1.7961216140253944e+09
+http_request_duration_seconds_created{method="GET",path="/stats/{code}"} 1.7961216154956114e+09
