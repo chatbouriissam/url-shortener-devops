@@ -23,7 +23,7 @@ spec:
       containers:
         - name: url-shortener
           # Pinned to a specific published commit SHA tag (avoid relying solely on :latest).
-          image: chatbouriissam/url-shortener:29ca89a384b5b4a944110cb213722296f77b4ab1
+          image: chatbouriissam/url-shortener:e59d258b4b0029c8988b6cab541e88f339d1bd19
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
