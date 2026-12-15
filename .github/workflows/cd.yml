@@ -1,0 +1,101 @@
+name: CD
+
+on:
+  workflow_run:
+    workflows: ["CI"]
+    types: [completed]
+    branches: [main]
+  pull_request:
+    paths:
+      - ".github/workflows/cd.yml"
+      - "k8s/**"
+      - "app/**"
+      - "Dockerfile"
+      - "requirements.txt"
+  workflow_dispatch:
+
+jobs:
+  # Ephemeral kind cluster on the GitHub-hosted runner: the runner cannot reach
+  # a student laptop's local kind cluster, so CD validates full K8s deploy + smoke + ZAP.
+  deploy-kind-and-dast:
+    runs-on: ubuntu-latest
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_sha || github.sha }}
+
+      - name: Install kind (v0.33.0) and kubectl (v1.37.4) with SHA-256 verification
+        run: |
+          KIND_VERSION="v0.33.0"
+          KIND_SHA256="aee6151561422756b764a4ae28e7f44cda5af5a9eead3cc9985112b1de8d8e0d"
+          curl -fsSLo kind "https://github.com/kubernetes-sigs/kind/releases/download/${KIND_VERSION}/kind-linux-amd64"
+          echo "${KIND_SHA256}  kind" | sha256sum -c -
+          chmod +x kind && sudo mv kind /usr/local/bin/kind
+
+          KUBECTL_VERSION="v1.37.4"
+          KUBECTL_SHA256="dbb78632a3ce9f64c5dbe98bf4200d3063ef67f806745cdf95caf0e1497f4ca8"
+          curl -fsSLo kubectl "https://dl.k8s.io/release/${KUBECTL_VERSION}/bin/linux/amd64/kubectl"
+          echo "${KUBECTL_SHA256}  kubectl" | sha256sum -c -
+          chmod +x kubectl && sudo mv kubectl /usr/local/bin/kubectl
+
+      - name: Build Docker image for kind
+        run: docker build -t url-shortener:cd .
+
+      - name: Create ephemeral kind cluster and deploy manifests
+        run: |
+          kind create cluster --name cd-cluster
+          kind load docker-image url-shortener:cd --name cd-cluster
+          kubectl apply -f k8s/
+          kubectl set image deployment/url-shortener url-shortener=url-shortener:cd
+          kubectl rollout status deployment/url-shortener --timeout=120s
+          kubectl get pods,svc -o wide
+
+      - name: Smoke test deployed Kubernetes service and run OWASP ZAP
+        run: |
+          kubectl port-forward svc/url-shortener 8000:8000 >/tmp/port-forward.log 2>&1 &
+          PF_PID=$!
+          trap 'kill "$PF_PID" >/dev/null 2>&1 || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8000/health >/dev/null 2>&1; then
+              break
+            fi
+            sleep 1
+          done
+
+          echo "=== /health ==="
+          curl -fsS http://127.0.0.1:8000/health && echo ""
+
+          echo "=== POST /shorten + redirect + stats ==="
+          CODE=$(curl -fsS -X POST http://127.0.0.1:8000/shorten \
+            -H "Content-Type: application/json" \
+            -d '{"url":"https://example.com"}' | python3 -c "import sys, json; print(json.load(sys.stdin)['code'])")
+          STATUS=$(curl -s -o /dev/null -w "%{http_code}" "http://127.0.0.1:8000/${CODE}")
+          echo "Redirect status for /${CODE}: ${STATUS}"
+          [ "$STATUS" = "307" ]
+          curl -fsS "http://127.0.0.1:8000/stats/${CODE}" && echo ""
+
+          echo "=== OWASP ZAP against Kubernetes service ==="
+          mkdir -p zap-cd-out && chmod 777 zap-cd-out
+          set +e
+          docker run --rm --network host -v "$PWD/zap-cd-out:/zap/wrk:rw" \
+            zaproxy/zap-stable:2.17.1 zap-api-scan.py \
+            -t http://127.0.0.1:8000/openapi.json -f openapi \
+            -r zap-cd-api-report.html -w zap-cd-api-report.md
+          api_rc=$?
+          set -e
+          echo "ZAP exit code: $api_rc"
+          if [ "$api_rc" -eq 1 ]; then
+            exit 1
+          fi
+
+      - name: Upload CD ZAP report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: zap-cd-report
+          path: zap-cd-out/
+
+      - name: Delete ephemeral kind cluster
+        if: always()
+        run: kind delete cluster --name cd-cluster
