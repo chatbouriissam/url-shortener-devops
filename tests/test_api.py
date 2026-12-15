@@ -43,3 +43,11 @@ def test_metrics_exposed():
     client.get("/health")
     body = client.get("/metrics").text
     assert "http_requests_total" in body
+
+
+def test_security_headers_present():
+    r = client.get("/health")
+    assert r.headers["x-content-type-options"] == "nosniff"
+    assert r.headers["x-frame-options"] == "DENY"
+    assert r.headers["referrer-policy"] == "no-referrer"
+    assert r.headers["cross-origin-resource-policy"] == "same-origin"

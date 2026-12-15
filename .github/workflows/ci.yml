@@ -74,11 +74,55 @@ jobs:
           name: trivy-report
           path: trivy-report.txt
 
+  dast:
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t url-shortener .
+      - name: Start API and run OWASP ZAP baseline and OpenAPI scans
+        run: |
+          docker network create zap-net
+          docker run -d --name api --network zap-net -p 127.0.0.1:8000:8000 url-shortener
+          trap 'docker rm -f api >/dev/null 2>&1 || true; docker network rm zap-net >/dev/null 2>&1 || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8000/health >/dev/null 2>&1; then
+              break
+            fi
+            sleep 1
+          done
+          curl -fsS http://127.0.0.1:8000/health
+          mkdir -p zap-out && chmod 777 zap-out
+          set +e
+          docker run --rm --network zap-net -v "$PWD/zap-out:/zap/wrk:rw" \
+            zaproxy/zap-stable:2.17.1 zap-baseline.py \
+            -t http://api:8000/docs \
+            -r zap-baseline-report.html -w zap-baseline-report.md -J zap-baseline-report.json
+          baseline_rc=$?
+          docker run --rm --network zap-net -v "$PWD/zap-out:/zap/wrk:rw" \
+            zaproxy/zap-stable:2.17.1 zap-api-scan.py \
+            -t http://api:8000/openapi.json -f openapi \
+            -r zap-api-report.html -w zap-api-report.md -J zap-api-report.json
+          api_rc=$?
+          set -e
+          echo "ZAP baseline exit code: $baseline_rc"
+          echo "ZAP API scan exit code: $api_rc"
+          if [ "$baseline_rc" -eq 1 ] || [ "$api_rc" -eq 1 ]; then
+            exit 1
+          fi
+      - name: Upload ZAP reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: zap-report
+          path: zap-out/
+
   # Runs only after a merge to main, and only if tests and scans passed.
   # Plain docker commands, so no third-party action ever sees the Docker Hub token.
   publish:
     runs-on: ubuntu-latest
-    needs: [test, sast, docker]
+    needs: [test, sast, docker, dast]
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     env:
       IMAGE: ${{ secrets.DOCKERHUB_USERNAME }}/url-shortener
