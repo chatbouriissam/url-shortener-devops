@@ -1,0 +1,13 @@
+=== health ===
+{"status":"ok"}
+
+=== shorten ===
+{"code":"rfqMjK4","short_path":"/rfqMjK4"}
+
+=== redirect ===
+status=307
+
+=== metrics sample ===
+http_requests_total{method="GET",path="/health",status="200"} 239.0
+http_requests_total{method="POST",path="/shorten",status="201"} 1.0
+http_request_duration_seconds_count{method="GET",path="/health"} 239.0
